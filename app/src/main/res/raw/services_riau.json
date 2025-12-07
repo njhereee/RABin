@@ -1,0 +1,64 @@
+{
+  "TENAGA KERJA": [
+    {
+      "name": "MANDOR",
+      "unit": "Hari",
+      "unit_price": 161900.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "KEPALA TUKANG",
+      "unit": "Hari",
+      "unit_price": 145700.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "TUKANG",
+      "unit": "Hari",
+      "unit_price": 129500.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "PEKERJA",
+      "unit": "Hari",
+      "unit_price": 121300.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "OPERATOR",
+      "unit": "Hari",
+      "unit_price": 161900.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "PEMBANTU OPERATOR",
+      "unit": "Hari",
+      "unit_price": 129500.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "SOPIR",
+      "unit": "Hari",
+      "unit_price": 129500.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "PEMBANTU SOPIR",
+      "unit": "Hari",
+      "unit_price": 121300.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "MEKANIK",
+      "unit": "Hari",
+      "unit_price": 161900.0,
+      "category": "TENAGA KERJA"
+    },
+    {
+      "name": "PEMBANTU MEKANIK",
+      "unit": "Hari",
+      "unit_price": 129500.0,
+      "category": "TENAGA KERJA"
+    }
+  ]
+}

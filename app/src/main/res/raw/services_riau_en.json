@@ -1,0 +1,64 @@
+{
+  "LABOR": [
+    {
+      "name": "Foreman",
+      "unit": "Day",
+      "unit_price": 161900.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Head Worker",
+      "unit": "Day",
+      "unit_price": 145700.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Skilled Worker",
+      "unit": "Day",
+      "unit_price": 129500.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Laborer",
+      "unit": "Day",
+      "unit_price": 121300.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Operator",
+      "unit": "Day",
+      "unit_price": 161900.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Assistant Operator",
+      "unit": "Day",
+      "unit_price": 129500.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Driver",
+      "unit": "Day",
+      "unit_price": 129500.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Assistant Driver",
+      "unit": "Day",
+      "unit_price": 121300.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Mechanic",
+      "unit": "Day",
+      "unit_price": 161900.0,
+      "category": "LABOR"
+    },
+    {
+      "name": "Assistant Mechanic",
+      "unit": "Day",
+      "unit_price": 129500.0,
+      "category": "LABOR"
+    }
+  ]
+}

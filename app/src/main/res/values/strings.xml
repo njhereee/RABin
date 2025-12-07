@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">RABin</string>
+    
+    <!-- Intro -->
+    <string name="loading">Loading…</string>
+    
+    <!-- Login & Register -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="register_title">Create Account</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    
+    <!-- Home -->
+    <string name="jakarta">Jakarta</string>
+    <string name="riau">Riau</string>
+    <string name="input_manual">Input Manual</string>
+    <string name="choose_building_type">Choose Building Type (Reference)</string>
+    
+    <!-- Input Manual -->
+    <string name="materials">Materials</string>
+    <string name="labor">Labor</string>
+    <string name="items_selected">Items Selected</string>
+    <string name="total">Total</string>
+    <string name="next">NEXT</string>
+    
+    <!-- Summary -->
+    <string name="summary">Summary</string>
+    <string name="generate_pdf">Generate PDF</string>
+    <string name="generate_excel">Generate Excel</string>
+    <string name="project_name">Project Name</string>
+    
+    <!-- History -->
+    <string name="history">History</string>
+    <string name="view">View</string>
+    <string name="no_history">No history available</string>
+    
+    <!-- Location -->
+    <string name="location">Lokasi</string>
+    <string name="select_location">Pilih Lokasi</string>
+    <string name="current_location">Lokasi Saat Ini: %1$s</string>
+    
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="change_username">Change Username</string>
+    <string name="change_language">Change Language</string>
+    <string name="change_password">Change Password</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Change Password -->
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="save">Save</string>
+    
+    <!-- Language -->
+    <string name="select_language">Select Language</string>
+    <string name="indonesian">Indonesian</string>
+    <string name="english">English</string>
+    <string name="search">Search</string>
+    <string name="scroll_to_top">Scroll to top</string>
+    
+    <!-- Logout -->
+    <string name="logout_confirmation">Are you sure you want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    
+    <!-- Errors -->
+    <string name="error_email_required">Email is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_email_exists">Email already exists</string>
+    
+    <!-- Success -->
+    <string name="success_registered">Registration successful</string>
+    <string name="success_password_changed">Password changed successfully</string>
+    <string name="success_username_changed">Username changed successfully</string>
+    
+    <!-- Reference / Building Type -->
+    <string name="reference_title">Choose Building Type</string>
+    <string name="rumah_tinggal">Rumah Tinggal</string>
+    <string name="bangunan_komersial">Bangunan Komersial</string>
+    <string name="hunian_vertikal">Hunian Vertikal</string>
+    <string name="custom">Custom</string>
+    <string name="tipe_21">Tipe 21</string>
+    <string name="tipe_36">Tipe 36</string>
+    <string name="tipe_45">Tipe 45</string>
+    <string name="tipe_54">Tipe 54</string>
+    <string name="tipe_60">Tipe 60</string>
+    <string name="rumah_2_lantai">Rumah 2 Lantai</string>
+    <string name="ruko_1_lantai">Ruko 1 Lantai</string>
+    <string name="ruko_2_lantai">Ruko 2 Lantai</string>
+    <string name="gedung_kantor_2_lantai">Gedung Kantor 2 Lantai</string>
+    <string name="apartemen_1_br">Apartemen 1 BR</string>
+    <string name="apartemen_2_br">Apartemen 2 BR</string>
+    <string name="kost_kostan">Kost-kostan</string>
+    <string name="input_luas_bangunan">Input Luas Bangunan (m²)</string>
+    <string name="luas_bangunan">Luas Bangunan</string>
+    <string name="continue_button">Continue</string>
+    <string name="error_area_required">Luas bangunan harus diisi</string>
+    <string name="error_area_invalid">Luas bangunan harus lebih dari 0</string>
+    <string name="loading_template">Loading template…</string>
+    
+    <!-- Drawer -->
+    <string name="not_logged">Not Logged</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+</resources>

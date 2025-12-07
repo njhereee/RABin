@@ -1,0 +1,64 @@
+{
+  "TENAGA_KERJA": [
+    {
+      "nama": "Mandor",
+      "satuan": "Hari",
+      "harga_satuan": 161900.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Kepala Tukang",
+      "satuan": "Hari",
+      "harga_satuan": 145700.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Tukang",
+      "satuan": "Hari",
+      "harga_satuan": 129500.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Pekerja",
+      "satuan": "Hari",
+      "harga_satuan": 121300.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Operator",
+      "satuan": "Hari",
+      "harga_satuan": 161900.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Pembantu Operator",
+      "satuan": "Hari",
+      "harga_satuan": 129500.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Sopir",
+      "satuan": "Hari",
+      "harga_satuan": 129500.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Pembantu Sopir",
+      "satuan": "Hari",
+      "harga_satuan": 121300.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Mekanik",
+      "satuan": "Hari",
+      "harga_satuan": 161900.0,
+      "kategori": "TENAGA KERJA"
+    },
+    {
+      "nama": "Pembantu Mekanik",
+      "satuan": "Hari",
+      "harga_satuan": 129500.0,
+      "kategori": "TENAGA KERJA"
+    }
+  ]
+}

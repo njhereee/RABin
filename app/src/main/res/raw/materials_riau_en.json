@@ -1,0 +1,288 @@
+{
+    "MATERIALS": [
+        {
+            "name": "Oil Paint",
+            "unit": "Kilogram",
+            "unit_price": 88000.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Wall Paint (Interior)",
+            "unit": "Kilogram",
+            "unit_price": 125500.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Primer Paint",
+            "unit": "Kilogram",
+            "unit_price": 19260.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Varnish Paint",
+            "unit": "Kilogram",
+            "unit_price": 72225.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Wood Primer/Red Lead",
+            "unit": "Kilogram",
+            "unit_price": 50162.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Alkali",
+            "unit": "Kilogram",
+            "unit_price": 112500.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Lime Wash",
+            "unit": "Kilogram",
+            "unit_price": 7625.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Paint Oil/Thinner",
+            "unit": "Liter",
+            "unit_price": 42000.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Anti-Rust Paint",
+            "unit": "Kilogram",
+            "unit_price": 83460.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Residue",
+            "unit": "Liter",
+            "unit_price": 95000.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Putty",
+            "unit": "Kilogram",
+            "unit_price": 41430.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Plamir",
+            "unit": "Kilogram",
+            "unit_price": 55383.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Roof Paint for Zinc/Tile",
+            "unit": "Kilogram",
+            "unit_price": 224700.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Sandpaper",
+            "unit": "Sheet",
+            "unit_price": 8303.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Polish",
+            "unit": "Liter",
+            "unit_price": 63686.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Paint Mixing Container",
+            "unit": "Piece",
+            "unit_price": 13782.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Ceramic Grout Powder",
+            "unit": "Kilogram",
+            "unit_price": 17976.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Gypsum/Cornice Grout Powder",
+            "unit": "Kilogram",
+            "unit_price": 7105.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "3 Inch Brush",
+            "unit": "Piece",
+            "unit_price": 17294.12,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "4 Inch Brush",
+            "unit": "Piece",
+            "unit_price": 24470.59,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "1 Inch Brush",
+            "unit": "Piece",
+            "unit_price": 9159.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Paint Roller",
+            "unit": "Piece",
+            "unit_price": 43827.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Formwork Oil",
+            "unit": "Liter",
+            "unit_price": 12669.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Caustic Soda",
+            "unit": "Kilogram",
+            "unit_price": 16264.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Soap",
+            "unit": "Piece",
+            "unit_price": 13782.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Glue",
+            "unit": "Kilogram",
+            "unit_price": 17333.33,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Wood Glue",
+            "unit": "Liter",
+            "unit_price": 41516.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Batacote",
+            "unit": "Kilogram",
+            "unit_price": 55383.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Wallpaper",
+            "unit": "Roll",
+            "unit_price": 346594.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Impra Paint/Wood Filler",
+            "unit": "Kilogram",
+            "unit_price": 85000.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Exterior Paint (Weather Shield)",
+            "unit": "Kilogram",
+            "unit_price": 138758.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Putty Knife/Scraper",
+            "unit": "Piece",
+            "unit_price": 16478.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Plastic Rope/Raffia",
+            "unit": "Roll",
+            "unit_price": 16478.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Ship Rope 0.5 Inch",
+            "unit": "Meter",
+            "unit_price": 10700.0,
+            "category": "MATERIALS"
+        },
+        {
+            "name": "Black Plastic (Tarpaulin)",
+            "unit": "Square Meter",
+            "unit_price": 6615.38,
+            "category": "MATERIALS"
+        }
+    ],
+    "TOOLS": [
+        {
+            "name": "Shovel",
+            "unit": "Piece",
+            "unit_price": 98975.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Cement Trowel",
+            "unit": "Piece",
+            "unit_price": 29639.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Hoe",
+            "unit": "Piece",
+            "unit_price": 115453.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Wire Brush",
+            "unit": "Piece",
+            "unit_price": 18250.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Wood Saw",
+            "unit": "Piece",
+            "unit_price": 98975.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Metal Saw",
+            "unit": "Piece",
+            "unit_price": 57673.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Machete",
+            "unit": "Piece",
+            "unit_price": 74258.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Chisel",
+            "unit": "Piece",
+            "unit_price": 107214.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Pruning Shears",
+            "unit": "Piece",
+            "unit_price": 57673.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "1 Inch Fiber Hose",
+            "unit": "Roll",
+            "unit_price": 1254468.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "2 Inch Spiral Hose",
+            "unit": "Meter",
+            "unit_price": 18939.0,
+            "category": "TOOLS"
+        },
+        {
+            "name": "Wheelbarrow",
+            "unit": "Unit",
+            "unit_price": 742794.0,
+            "category": "TOOLS"
+        }
+    ]
+}

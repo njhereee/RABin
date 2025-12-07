@@ -1,0 +1,288 @@
+{
+    "BAHAN": [
+        {
+            "nama": "Cat Minyak",
+            "satuan": "Kilogram",
+            "harga_satuan": 88000.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Tembok (Interior)",
+            "satuan": "Kilogram",
+            "harga_satuan": 125500.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Dasar",
+            "satuan": "Kilogram",
+            "harga_satuan": 19260.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Pernis",
+            "satuan": "Kilogram",
+            "harga_satuan": 72225.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Kayu Dasar/Meni",
+            "satuan": "Kilogram",
+            "harga_satuan": 50162.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Alkali",
+            "satuan": "Kilogram",
+            "harga_satuan": 112500.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Kapur Tembok",
+            "satuan": "Kilogram",
+            "harga_satuan": 7625.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Minyak Cat/Tiner",
+            "satuan": "Liter",
+            "harga_satuan": 42000.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Anti Karat",
+            "satuan": "Kilogram",
+            "harga_satuan": 83460.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Residu",
+            "satuan": "Liter",
+            "harga_satuan": 95000.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Dempul",
+            "satuan": "Kilogram",
+            "harga_satuan": 41430.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Plamir",
+            "satuan": "Kilogram",
+            "harga_satuan": 55383.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Atap Seng/Genteng",
+            "satuan": "Kilogram",
+            "harga_satuan": 224700.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Kertas Pasir/Amplas",
+            "satuan": "Lembar",
+            "harga_satuan": 8303.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Plitur",
+            "satuan": "Liter",
+            "harga_satuan": 63686.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Tempat Adukan Cat",
+            "satuan": "Buah",
+            "harga_satuan": 13782.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Tepung Pengisi Nat Keramik",
+            "satuan": "Kilogram",
+            "harga_satuan": 17976.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Tepung Pengisi Nat Gipsum/Lis",
+            "satuan": "Kilogram",
+            "harga_satuan": 7105.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Kuas 3 Inci",
+            "satuan": "Buah",
+            "harga_satuan": 17294.12,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Kuas 4 Inci",
+            "satuan": "Buah",
+            "harga_satuan": 24470.59,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Kuas 1 Inci",
+            "satuan": "Buah",
+            "harga_satuan": 9159.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Kuas Gulung/Rol",
+            "satuan": "Buah",
+            "harga_satuan": 43827.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Minyak Bekisting",
+            "satuan": "Liter",
+            "harga_satuan": 12669.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Soda Api",
+            "satuan": "Kilogram",
+            "harga_satuan": 16264.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Sabun",
+            "satuan": "Buah",
+            "harga_satuan": 13782.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Lem",
+            "satuan": "Kilogram",
+            "harga_satuan": 17333.33,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Lem Kayu",
+            "satuan": "Liter",
+            "harga_satuan": 41516.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Batacote",
+            "satuan": "Kilogram",
+            "harga_satuan": 55383.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Wallpaper",
+            "satuan": "Roll",
+            "harga_satuan": 346594.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Impra/Pengisi Kayu",
+            "satuan": "Kilogram",
+            "harga_satuan": 85000.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Cat Eksterior (Tahan Cuaca)",
+            "satuan": "Kilogram",
+            "harga_satuan": 138758.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Sendok Dempul/Skrap",
+            "satuan": "Buah",
+            "harga_satuan": 16478.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Tali Plastik/Rafia",
+            "satuan": "Roll",
+            "harga_satuan": 16478.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Tali Kapal 0,5 Inci",
+            "satuan": "Meter",
+            "harga_satuan": 10700.0,
+            "kategori": "BAHAN"
+        },
+        {
+            "nama": "Plastik Hitam (Terpal)",
+            "satuan": "Meter Persegi",
+            "harga_satuan": 6615.38,
+            "kategori": "BAHAN"
+        }
+    ],
+    "ALAT": [
+        {
+            "nama": "Sekop",
+            "satuan": "Buah",
+            "harga_satuan": 98975.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Sendok Semen",
+            "satuan": "Buah",
+            "harga_satuan": 29639.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Cangkul",
+            "satuan": "Buah",
+            "harga_satuan": 115453.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Sikat Kawat",
+            "satuan": "Buah",
+            "harga_satuan": 18250.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Gergaji Kayu",
+            "satuan": "Buah",
+            "harga_satuan": 98975.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Gergaji Besi",
+            "satuan": "Buah",
+            "harga_satuan": 57673.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Parang",
+            "satuan": "Buah",
+            "harga_satuan": 74258.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Dodos",
+            "satuan": "Buah",
+            "harga_satuan": 107214.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Gunting Pangkas",
+            "satuan": "Buah",
+            "harga_satuan": 57673.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Selang Serabut 1 Inci",
+            "satuan": "Roll",
+            "harga_satuan": 1254468.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Selang Spiral 2 Inci",
+            "satuan": "Meter",
+            "harga_satuan": 18939.0,
+            "kategori": "ALAT"
+        },
+        {
+            "nama": "Gerobak Sorong",
+            "satuan": "Unit",
+            "harga_satuan": 742794.0,
+            "kategori": "ALAT"
+        }
+    ]
+}

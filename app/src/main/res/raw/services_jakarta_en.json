@@ -1,0 +1,70 @@
+{
+  "LABOR_SERVICES": [
+    {
+      "name": "Pile Foundation (Mini Pile Size 25x25 cm) Specification: Solid Box K500, 6m Length crack 2.24, Including Installation Labor",
+      "unit": "m",
+      "unit_price": 328070.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Metal Collection Maintenance Cost - Expert Labor, Chemicals (Acetone, Ethanol), Distilled Water, Rubber Gloves",
+      "unit": "unit",
+      "unit_price": 518450.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Firearms Collection Maintenance Cost - Expert Labor, Chemicals (Acetone, Ethanol), Distilled Water, Rubber Gloves",
+      "unit": "piece",
+      "unit_price": 518450.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Fumigation - Fumigation Drug: phosphine (Ph3) tablet form, Labor, Transportation",
+      "unit": "m³",
+      "unit_price": 64957.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Elevator 1350 Kg (17 People), 90 Mpm, 9 Floors, Power Source: AC 220/380 V/5 Ph",
+      "unit": "unit",
+      "unit_price": 1500802449.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Hydraulic Jack - Vehicle Lifting Aid Tool with Hydraulic Power",
+      "unit": "unit",
+      "unit_price": 4654648.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Coldplastic Road Marking 1 Application Colored - Installed Work",
+      "unit": "m²",
+      "unit_price": 357000.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Coldplastic Road Marking 1 Application White Color - Installed Work",
+      "unit": "m²",
+      "unit_price": 395004.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Thermoplastic Road Marking Colored Min. 3 mm Thickness - Installed Work",
+      "unit": "m²",
+      "unit_price": 288765.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Thermoplastic Road Marking White Color Min. 3 mm Thickness - Installed Work",
+      "unit": "m²",
+      "unit_price": 286570.0,
+      "category": "LABOR SERVICES"
+    },
+    {
+      "name": "Pest Control - Pest Control Drug, Mouse Trap, Labor, Transportation (One Year Warranty)",
+      "unit": "m²",
+      "unit_price": 52869.0,
+      "category": "LABOR SERVICES"
+    }
+  ]
+}

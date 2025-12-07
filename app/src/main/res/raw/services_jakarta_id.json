@@ -1,0 +1,70 @@
+{
+  "UPAH_TENAGA_KERJA": [
+    {
+      "nama": "Tiang Pancang (Mini Pile Uk. 25x25 cm) Spesifikasi: Kotak Masif K500, Panjang 6m crack 2.24, Termasuk Upah Pancang",
+      "satuan": "m",
+      "harga_satuan": 328070.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Biaya Pemeliharaan Koleksi Logam - Tenaga Ahli, Bahan Kimia (Aseton, Etanol), Aquades, Sarung Tangan Karet",
+      "satuan": "unit",
+      "harga_satuan": 518450.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Biaya Pemeliharaan Koleksi Senjata Api - Tenaga Ahli, Bahan Kimia (Aseton, Etanol), Aquades, Sarung Tangan Karet",
+      "satuan": "buah",
+      "harga_satuan": 518450.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Fumigasi - Obat/Fumigasi: fosphine (Ph3) bentuk tablet, Tenaga Kerja, Transportasi",
+      "satuan": "m³",
+      "harga_satuan": 64957.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Lift 1350 Kg (17 Orang), 90 Mpm, 9 Lantai, Sumber Tenaga: AC 220/380 V/5 Ph",
+      "satuan": "unit",
+      "harga_satuan": 1500802449.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Dongkrak Hidrolik - Alat Bantu Mengangkat Kendaraan Dengan Tenaga Hidrolik",
+      "satuan": "unit",
+      "harga_satuan": 4654648.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Marka Jalan Coldplastic 1 Kali Aplikasi Berwarna - Pekerjaan Terpasang",
+      "satuan": "m²",
+      "harga_satuan": 357000.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Marka Jalan Coldplastic 1 Kali Aplikasi Warna Putih - Pekerjaan Terpasang",
+      "satuan": "m²",
+      "harga_satuan": 395004.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Marka Jalan Thermoplastic Berwarna Tebal Min. 3 mm - Pekerjaan Terpasang",
+      "satuan": "m²",
+      "harga_satuan": 288765.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Marka Jalan Thermoplastic Warna Putih Tebal Min. 3 mm - Pekerjaan Terpasang",
+      "satuan": "m²",
+      "harga_satuan": 286570.0,
+      "kategori": "UPAH TENAGA KERJA"
+    },
+    {
+      "nama": "Pest Control - Obat/Pest Control, Perangkap Tikus, Tenaga Kerja, Transportasi (Garansi Satu Tahun)",
+      "satuan": "m²",
+      "harga_satuan": 52869.0,
+      "kategori": "UPAH TENAGA KERJA"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "BAHAN": [
+    {
+      "name": "CAT MINYAK",
+      "unit": "Kilogram",
+      "unit_price": 88000.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT TEMBOK (INTERIOR)",
+      "unit": "Kilogram",
+      "unit_price": 125500.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT DASAR",
+      "unit": "Kilogram",
+      "unit_price": 19260.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT VERNISH",
+      "unit": "Kilogram",
+      "unit_price": 72225.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT KAYU DASAR/MENI",
+      "unit": "Kilogram",
+      "unit_price": 50162.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "ALKALI",
+      "unit": "Kilogram",
+      "unit_price": 112500.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "KAPUR TEMBOK",
+      "unit": "Kilogram",
+      "unit_price": 7625.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "MINYAK CAT/THINNER",
+      "unit": "Liter",
+      "unit_price": 42000.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT ANTI KARAT",
+      "unit": "Kilogram",
+      "unit_price": 83460.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "RESIDU",
+      "unit": "Liter",
+      "unit_price": 95000.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "DEMPUL",
+      "unit": "Kilogram",
+      "unit_price": 41430.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "PLAMIR",
+      "unit": "Kilogram",
+      "unit_price": 55383.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT ATAP SENG/GENTENG",
+      "unit": "Kilogram",
+      "unit_price": 224700.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "KERTAS PASIR/AMPLAS",
+      "unit": "Lembar",
+      "unit_price": 8303.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "PLITUR",
+      "unit": "Liter",
+      "unit_price": 63686.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "TEMPAT ADUKAN CAT",
+      "unit": "Buah",
+      "unit_price": 13782.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "TEPUNG PENGISI NAT KERAMIK",
+      "unit": "Kilogram",
+      "unit_price": 17976.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "TEPUNG PENGISI NAT GYPSUM/CORNICE",
+      "unit": "Kilogram",
+      "unit_price": 7105.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "KUAS 3\"",
+      "unit": "Buah",
+      "unit_price": 17294.12,
+      "category": "BAHAN"
+    },
+    {
+      "name": "KUAS 4\"",
+      "unit": "Buah",
+      "unit_price": 24470.59,
+      "category": "BAHAN"
+    },
+    {
+      "name": "KUAS 1\"",
+      "unit": "Buah",
+      "unit_price": 9159.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "KUAS GULUNG/ROL",
+      "unit": "Buah",
+      "unit_price": 43827.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "MINYAK BEKISTING",
+      "unit": "Liter",
+      "unit_price": 12669.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "SODA API",
+      "unit": "Kilogram",
+      "unit_price": 16264.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "SABUN",
+      "unit": "Buah",
+      "unit_price": 13782.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "LEM",
+      "unit": "Kilogram",
+      "unit_price": 17333.33,
+      "category": "BAHAN"
+    },
+    {
+      "name": "LEM KAYU",
+      "unit": "Liter",
+      "unit_price": 41516.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "BATACOTE",
+      "unit": "Kilogram",
+      "unit_price": 55383.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "WALLPAPER",
+      "unit": "Roll",
+      "unit_price": 346594.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT IMPRA/WOOD FILLER",
+      "unit": "Kilogram",
+      "unit_price": 85000.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "CAT EKSTERIOR (WEATHER SHIELD)",
+      "unit": "Kilogram",
+      "unit_price": 138758.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "SENDOK DEMPUL/SCRAP",
+      "unit": "Buah",
+      "unit_price": 16478.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "TALI PLASTIK/RAPIA",
+      "unit": "Roll",
+      "unit_price": 16478.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "TALI KAPAL 0,5\"",
+      "unit": "Meter",
+      "unit_price": 10700.0,
+      "category": "BAHAN"
+    },
+    {
+      "name": "PLASTIK HITAM (TERPAL)",
+      "unit": "Meter Persegi",
+      "unit_price": 6615.38,
+      "category": "BAHAN"
+    }
+  ],
+  "ALAT": [
+    {
+      "name": "SEKOP",
+      "unit": "Buah",
+      "unit_price": 98975.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "SENDOK SEMEN",
+      "unit": "Buah",
+      "unit_price": 29639.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "CANGKUL",
+      "unit": "Buah",
+      "unit_price": 115453.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "SIKAT KAWAT",
+      "unit": "Buah",
+      "unit_price": 18250.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "GERGAJI KAYU",
+      "unit": "Buah",
+      "unit_price": 98975.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "GERGAJI BESI",
+      "unit": "Buah",
+      "unit_price": 57673.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "PARANG",
+      "unit": "Buah",
+      "unit_price": 74258.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "DODOS",
+      "unit": "Buah",
+      "unit_price": 107214.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "GUNTING PANGKAS",
+      "unit": "Buah",
+      "unit_price": 57673.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "SELANG SERABUT 1\"",
+      "unit": "Roll",
+      "unit_price": 1254468.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "SELANG SPIRAL 2\"",
+      "unit": "Meter",
+      "unit_price": 18939.0,
+      "category": "ALAT"
+    },
+    {
+      "name": "GEROBAK SORONG",
+      "unit": "Unit",
+      "unit_price": 742794.0,
+      "category": "ALAT"
+    }
+  ]
+}
