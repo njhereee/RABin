@@ -4,8 +4,10 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="8dp"
-    app:cardCornerRadius="12dp"
-    app:cardElevation="4dp">
+    app:cardCornerRadius="16dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="@color/white"
+    app:strokeWidth="0dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -19,39 +21,47 @@
             android:layout_height="wrap_content"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_primary" />
+            android:textColor="@color/text_dark" />
 
         <TextView
             android:id="@+id/tvHistoryDate"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textSize="12sp"
-            android:textColor="@color/gray_dark"
+            android:textColor="@color/text_medium"
             android:layout_marginTop="4dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0F0F0"
+            android:layout_marginVertical="12dp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:layout_marginTop="8dp">
+            android:gravity="center_vertical">
 
             <TextView
                 android:id="@+id/tvHistoryTotal"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:textSize="14sp"
+                android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="@color/gray_primary" />
+                android:textColor="@color/text_dark" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnViewHistory"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/view"
-                android:backgroundTint="@color/gray_primary"
-                app:cornerRadius="24dp" />
+                android:backgroundTint="#E6E6FA"
+                android:textColor="@color/text_dark"
+                app:cornerRadius="12dp"
+                android:textSize="13sp"
+                android:paddingHorizontal="20dp" />
         </LinearLayout>
     </LinearLayout>
 

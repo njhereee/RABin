@@ -31,20 +31,20 @@ public class ProfileFragment extends Fragment {
         tvUsername = view.findViewById(R.id.tvUsername);
         tvEmail = view.findViewById(R.id.tvEmail);
 
-        tvUsername.setText(sessionManager.getUsername());
-        tvEmail.setText(sessionManager.getEmail());
+        updateUserInfo();
 
         MaterialCardView cardChangeUsername = view.findViewById(R.id.cardChangeUsername);
         cardChangeUsername.setOnClickListener(v -> {
-            // TODO: Implement change username
-        });
-
-        MaterialCardView cardChangeLanguage = view.findViewById(R.id.cardChangeLanguage);
-        cardChangeLanguage.setOnClickListener(v -> {
             if (getActivity() instanceof MainActivity) {
-                ((MainActivity) getActivity()).replaceFragment(new LanguageFragment());
+                ((MainActivity) getActivity()).replaceFragment(new ChangeUsernameFragment(), true);
             }
         });
+
+        // Language change is now handled in drawer menu, remove from profile
+        MaterialCardView cardChangeLanguage = view.findViewById(R.id.cardChangeLanguage);
+        if (cardChangeLanguage != null) {
+            cardChangeLanguage.setVisibility(View.GONE);
+        }
 
         MaterialCardView cardChangePassword = view.findViewById(R.id.cardChangePassword);
         cardChangePassword.setOnClickListener(v -> {
@@ -59,6 +59,28 @@ public class ProfileFragment extends Fragment {
                 ((MainActivity) getActivity()).replaceFragment(new LogoutFragment());
             }
         });
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        // Refresh user info when returning to this fragment
+        updateUserInfo();
+    }
+
+    private void updateUserInfo() {
+        if (tvUsername != null && sessionManager != null) {
+            String username = sessionManager.getUsername();
+            if (username != null && !username.isEmpty()) {
+                tvUsername.setText(username);
+            }
+        }
+        if (tvEmail != null && sessionManager != null) {
+            String email = sessionManager.getEmail();
+            if (email != null && !email.isEmpty()) {
+                tvEmail.setText(email);
+            }
+        }
     }
 }
 

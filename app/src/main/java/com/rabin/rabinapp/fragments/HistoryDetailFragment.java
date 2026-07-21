@@ -66,7 +66,7 @@ public class HistoryDetailFragment extends Fragment {
         }
 
         if (history == null) {
-            Toast.makeText(requireContext(), "History data not found", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), getString(R.string.history_not_found), Toast.LENGTH_SHORT).show();
             if (getActivity() != null) {
                 getActivity().onBackPressed();
             }
@@ -173,12 +173,12 @@ public class HistoryDetailFragment extends Fragment {
             intent.setFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
             try {
                 startActivity(intent);
-                Toast.makeText(requireContext(), fileType + " opened successfully", Toast.LENGTH_SHORT).show();
+                Toast.makeText(requireContext(), getString(R.string.file_opened, fileType), Toast.LENGTH_SHORT).show();
             } catch (Exception e) {
-                Toast.makeText(requireContext(), "No " + fileType + " viewer found", Toast.LENGTH_SHORT).show();
+                Toast.makeText(requireContext(), getString(R.string.no_file_viewer, fileType), Toast.LENGTH_SHORT).show();
             }
         } else {
-            Toast.makeText(requireContext(), fileType + " file not found", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), getString(R.string.file_not_found, fileType), Toast.LENGTH_SHORT).show();
         }
     }
 }

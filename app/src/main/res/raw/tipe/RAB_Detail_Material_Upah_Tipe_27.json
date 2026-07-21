@@ -1,0 +1,966 @@
+{
+  "metadata": {
+    "lokasi": "Pekanbaru, Riau",
+    "tahun": "2024-2025",
+    "mata_uang": "IDR",
+    "tipe_rab": "Detail Material & Upah",
+    "catatan": "RAB dengan breakdown material dan upah terpisah",
+    "sumber_harga_material": "ANTARA News Riau, Survey Pasar Pekanbaru 2024-2025",
+    "sumber_harga_upah": "Standar Upah Pekerja Konstruksi Riau 2024-2025"
+  },
+  "tipe": "27",
+  "luas_bangunan": 27,
+  "satuan_luas": "m²",
+  "deskripsi": "Rumah subsidi plus, lebih lega dari tipe 21",
+  "spesifikasi": {
+    "kamar_tidur": 2,
+    "kamar_mandi": 1
+  },
+  "pekerjaan": [
+    {
+      "kategori": "A. PEKERJAAN PERSIAPAN",
+      "items": [
+        {
+          "nama": "Pembersihan Lahan",
+          "satuan": "m²",
+          "volume": 27,
+          "material": [],
+          "upah": [
+            {
+              "jenis": "Pekerja",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 100000
+            }
+          ],
+          "total_material": 0,
+          "total_upah": 100000,
+          "total": 100000
+        },
+        {
+          "nama": "Pengukuran & Bowplank",
+          "satuan": "m'",
+          "volume": 22,
+          "material": [
+            {
+              "jenis": "Kayu Meranti",
+              "volume": 22,
+              "satuan": "papan",
+              "harga_satuan": 4500,
+              "jumlah": 99000
+            },
+            {
+              "jenis": "Paku",
+              "volume": 2,
+              "satuan": "kg",
+              "harga_satuan": 20000,
+              "jumlah": 40000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Kayu",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 150000
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 100000
+            }
+          ],
+          "total_material": -461000,
+          "total_upah": 250000,
+          "total": -211000
+        },
+        {
+          "nama": "Mobilisasi Alat",
+          "satuan": "ls",
+          "volume": 1,
+          "material": [],
+          "upah": [
+            {
+              "jenis": "Sewa Alat & Transportasi",
+              "volume": 1,
+              "satuan": "paket",
+              "harga_satuan": 600000,
+              "jumlah": 600000
+            }
+          ],
+          "total_material": 0,
+          "total_upah": 600000,
+          "total": 600000
+        }
+      ],
+      "subtotal_material": 139000,
+      "subtotal_upah": 950000,
+      "subtotal": 489000
+    },
+    {
+      "kategori": "B. PEKERJAAN TANAH",
+      "items": [
+        {
+          "nama": "Galian Tanah Pondasi",
+          "satuan": "m³",
+          "volume": 10,
+          "material": [],
+          "upah": [
+            {
+              "jenis": "Pekerja",
+              "volume": 4,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 400000
+            }
+          ],
+          "total_material": 0,
+          "total_upah": 400000,
+          "total": 400000
+        },
+        {
+          "nama": "Urugan Pasir Bawah Lantai",
+          "satuan": "m³",
+          "volume": 3,
+          "material": [
+            {
+              "jenis": "Pasir Bangka",
+              "volume": 3,
+              "satuan": "m³",
+              "harga_satuan": 320000,
+              "jumlah": 960000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Pekerja",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 200000
+            }
+          ],
+          "total_material": 960000,
+          "total_upah": 200000,
+          "total": 1160000
+        },
+        {
+          "nama": "Pemadatan Tanah",
+          "satuan": "m²",
+          "volume": 27,
+          "material": [],
+          "upah": [
+            {
+              "jenis": "Pekerja + Alat",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 250000,
+              "jumlah": 250000
+            }
+          ],
+          "total_material": 0,
+          "total_upah": 250000,
+          "total": 250000
+        }
+      ],
+      "subtotal_material": 960000,
+      "subtotal_upah": 850000,
+      "subtotal": 1810000
+    },
+    {
+      "kategori": "C. PEKERJAAN STRUKTUR & PONDASI",
+      "items": [
+        {
+          "nama": "Pondasi Batu Kali",
+          "satuan": "m³",
+          "volume": 3.5,
+          "material": [
+            {
+              "jenis": "Batu Kali",
+              "volume": 3.5,
+              "satuan": "m³",
+              "harga_satuan": 200000,
+              "jumlah": 700000
+            },
+            {
+              "jenis": "Semen Padang",
+              "volume": 10,
+              "satuan": "zak",
+              "harga_satuan": 65000,
+              "jumlah": 705250
+            },
+            {
+              "jenis": "Pasir Bangka",
+              "volume": 1.4,
+              "satuan": "m³",
+              "harga_satuan": 320000,
+              "jumlah": 448000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Batu",
+              "volume": 3,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 472500
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 6,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 630000
+            }
+          ],
+          "total_material": 1853250,
+          "total_upah": 1225000,
+          "total": 3078250
+        },
+        {
+          "nama": "Sloof Beton 15x20 cm",
+          "satuan": "m'",
+          "volume": 22,
+          "material": [
+            {
+              "jenis": "Semen Padang",
+              "volume": 18,
+              "satuan": "zak",
+              "harga_satuan": 65000,
+              "jumlah": 1425600
+            },
+            {
+              "jenis": "Pasir Bangka",
+              "volume": 1.1,
+              "satuan": "m³",
+              "harga_satuan": 320000,
+              "jumlah": 352000
+            },
+            {
+              "jenis": "Batu Split",
+              "volume": 1.5,
+              "satuan": "m³",
+              "harga_satuan": 300000,
+              "jumlah": 462000
+            },
+            {
+              "jenis": "Besi Beton 10mm",
+              "volume": 33,
+              "satuan": "batang",
+              "harga_satuan": 54000,
+              "jumlah": 1782000
+            },
+            {
+              "jenis": "Kawat Beton",
+              "volume": 4,
+              "satuan": "kg",
+              "harga_satuan": 85000,
+              "jumlah": 374000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Besi",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 264000
+            },
+            {
+              "jenis": "Tukang Batu",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 395999
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 5,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 550000
+            }
+          ],
+          "total_material": 4395600,
+          "total_upah": 4950000,
+          "total": 9345600
+        },
+        {
+          "nama": "Kolom Beton 13x13 cm",
+          "satuan": "m'",
+          "volume": 18,
+          "material": [
+            {
+              "jenis": "Semen Padang",
+              "volume": 13,
+              "satuan": "zak",
+              "harga_satuan": 65000,
+              "jumlah": 877500
+            },
+            {
+              "jenis": "Pasir Bangka",
+              "volume": 1.1,
+              "satuan": "m³",
+              "harga_satuan": 320000,
+              "jumlah": 345600
+            },
+            {
+              "jenis": "Batu Split",
+              "volume": 1.3,
+              "satuan": "m³",
+              "harga_satuan": 300000,
+              "jumlah": 405000
+            },
+            {
+              "jenis": "Besi Beton 12mm",
+              "volume": 22,
+              "satuan": "batang",
+              "harga_satuan": 88000,
+              "jumlah": 1980000
+            },
+            {
+              "jenis": "Kawat Beton",
+              "volume": 3,
+              "satuan": "kg",
+              "harga_satuan": 85000,
+              "jumlah": 306000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Besi",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 270000
+            },
+            {
+              "jenis": "Tukang Batu",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 270000
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 3,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 360000
+            }
+          ],
+          "total_material": 3914100,
+          "total_upah": 2970000,
+          "total": 6884100
+        }
+      ],
+      "subtotal_material": 10162950,
+      "subtotal_upah": 9145000,
+      "subtotal": 19307950
+    },
+    {
+      "kategori": "D. PEKERJAAN DINDING",
+      "items": [
+        {
+          "nama": "Pasang Bata Merah",
+          "satuan": "m²",
+          "volume": 75,
+          "material": [
+            {
+              "jenis": "Bata Merah",
+              "volume": 5250,
+              "satuan": "buah",
+              "harga_satuan": 650,
+              "jumlah": 3412500
+            },
+            {
+              "jenis": "Semen Padang",
+              "volume": 18,
+              "satuan": "zak",
+              "harga_satuan": 65000,
+              "jumlah": 1218750
+            },
+            {
+              "jenis": "Pasir Bangka",
+              "volume": 2.2,
+              "satuan": "m³",
+              "harga_satuan": 320000,
+              "jumlah": 720000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Batu",
+              "volume": 6,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 900000
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 6,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 600000
+            }
+          ],
+          "total_material": 5351250,
+          "total_upah": 1500000,
+          "total": 6851250
+        },
+        {
+          "nama": "Plesteran",
+          "satuan": "m²",
+          "volume": 150,
+          "material": [
+            {
+              "jenis": "Semen Padang",
+              "volume": 24,
+              "satuan": "zak",
+              "harga_satuan": 65000,
+              "jumlah": 1560000
+            },
+            {
+              "jenis": "Pasir Bangka",
+              "volume": 3.0,
+              "satuan": "m³",
+              "harga_satuan": 320000,
+              "jumlah": 960000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Batu",
+              "volume": 4,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 675000
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 4,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 450000
+            }
+          ],
+          "total_material": 2520000,
+          "total_upah": 1125000,
+          "total": 3645000
+        },
+        {
+          "nama": "Acian",
+          "satuan": "m²",
+          "volume": 150,
+          "material": [
+            {
+              "jenis": "Semen Padang",
+              "volume": 12,
+              "satuan": "zak",
+              "harga_satuan": 65000,
+              "jumlah": 780000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Batu",
+              "volume": 3,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 450000
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 3,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 300000
+            }
+          ],
+          "total_material": 780000,
+          "total_upah": 750000,
+          "total": 1530000
+        }
+      ],
+      "subtotal_material": 8651250,
+      "subtotal_upah": 3375000,
+      "subtotal": 12026250
+    },
+    {
+      "kategori": "E. PEKERJAAN ATAP",
+      "items": [
+        {
+          "nama": "Rangka Atap Kayu",
+          "satuan": "m²",
+          "volume": 38,
+          "material": [
+            {
+              "jenis": "Kayu Meranti 5/7",
+              "volume": 0.46,
+              "satuan": "m³",
+              "harga_satuan": 4500000,
+              "jumlah": 2070000
+            },
+            {
+              "jenis": "Paku",
+              "volume": 5,
+              "satuan": "kg",
+              "harga_satuan": 20000,
+              "jumlah": 114000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Kayu",
+              "volume": 4,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 683999
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 4,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 455999
+            }
+          ],
+          "total_material": 2184000,
+          "total_upah": 1140000,
+          "total": 3324000
+        },
+        {
+          "nama": "Penutup Atap Genteng Metal",
+          "satuan": "m²",
+          "volume": 38,
+          "material": [
+            {
+              "jenis": "Genteng Metal",
+              "volume": 38,
+              "satuan": "m²",
+              "harga_satuan": 65000,
+              "jumlah": 2470000
+            },
+            {
+              "jenis": "Skrup Genteng",
+              "volume": 380,
+              "satuan": "pcs",
+              "harga_satuan": 200,
+              "jumlah": 76000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Kayu",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 341999
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 227999
+            }
+          ],
+          "total_material": 2546000,
+          "total_upah": 570000,
+          "total": 3116000
+        }
+      ],
+      "subtotal_material": 4730000,
+      "subtotal_upah": 1710000,
+      "subtotal": 6440000
+    },
+    {
+      "kategori": "F. PEKERJAAN LANTAI",
+      "items": [
+        {
+          "nama": "Lantai Keramik 40x40",
+          "satuan": "m²",
+          "volume": 27,
+          "material": [
+            {
+              "jenis": "Keramik 40x40",
+              "volume": 29,
+              "satuan": "m²",
+              "harga_satuan": 55000,
+              "jumlah": 1595000
+            },
+            {
+              "jenis": "Semen Padang",
+              "volume": 7,
+              "satuan": "zak",
+              "harga_satuan": 65000,
+              "jumlah": 491400
+            },
+            {
+              "jenis": "Pasir Bangka",
+              "volume": 0.8,
+              "satuan": "m³",
+              "harga_satuan": 320000,
+              "jumlah": 259199
+            },
+            {
+              "jenis": "Nat Keramik",
+              "volume": 7,
+              "satuan": "kg",
+              "harga_satuan": 15000,
+              "jumlah": 113400
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Keramik",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 324000
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 216000
+            }
+          ],
+          "total_material": 2458999,
+          "total_upah": 540000,
+          "total": 2998999
+        }
+      ],
+      "subtotal_material": 2458999,
+      "subtotal_upah": 540000,
+      "subtotal": 2998999
+    },
+    {
+      "kategori": "G. PEKERJAAN PLAFON",
+      "items": [
+        {
+          "nama": "Rangka Hollow + Plafon Gypsum",
+          "satuan": "m²",
+          "volume": 27,
+          "material": [
+            {
+              "jenis": "Hollow Galvanis",
+              "volume": 33,
+              "satuan": "batang",
+              "harga_satuan": 42000,
+              "jumlah": 1386000
+            },
+            {
+              "jenis": "Gypsum 9mm",
+              "volume": 29,
+              "satuan": "m²",
+              "harga_satuan": 45000,
+              "jumlah": 1305000
+            },
+            {
+              "jenis": "Sekrup Gypsum",
+              "volume": 500,
+              "satuan": "pcs",
+              "harga_satuan": 150,
+              "jumlah": 75000
+            },
+            {
+              "jenis": "Compound",
+              "volume": 10,
+              "satuan": "kg",
+              "harga_satuan": 25000,
+              "jumlah": 270000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Gypsum",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 150000,
+              "jumlah": 445500
+            },
+            {
+              "jenis": "Pekerja",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 100000,
+              "jumlah": 297000
+            }
+          ],
+          "total_material": 3036000,
+          "total_upah": 742500,
+          "total": 3778500
+        }
+      ],
+      "subtotal_material": 3036000,
+      "subtotal_upah": 742500,
+      "subtotal": 3778500
+    },
+    {
+      "kategori": "H. PEKERJAAN PINTU & JENDELA",
+      "items": [
+        {
+          "nama": "Pintu Panel + Kusen",
+          "satuan": "unit",
+          "volume": 3,
+          "material": [
+            {
+              "jenis": "Pintu Panel Siap Pasang",
+              "volume": 3,
+              "satuan": "unit",
+              "harga_satuan": 1850000,
+              "jumlah": 5550000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Kayu + Pekerja",
+              "volume": 3,
+              "satuan": "unit",
+              "harga_satuan": 200000,
+              "jumlah": 600000
+            }
+          ],
+          "total_material": 5550000,
+          "total_upah": 600000,
+          "total": 6150000
+        },
+        {
+          "nama": "Jendela Aluminium + Kaca",
+          "satuan": "unit",
+          "volume": 3,
+          "material": [
+            {
+              "jenis": "Jendela Aluminium + Kaca",
+              "volume": 3,
+              "satuan": "unit",
+              "harga_satuan": 950000,
+              "jumlah": 2850000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Aluminium",
+              "volume": 3,
+              "satuan": "unit",
+              "harga_satuan": 100000,
+              "jumlah": 300000
+            }
+          ],
+          "total_material": 2850000,
+          "total_upah": 300000,
+          "total": 3150000
+        }
+      ],
+      "subtotal_material": 8400000,
+      "subtotal_upah": 900000,
+      "subtotal": 9300000
+    },
+    {
+      "kategori": "I. PEKERJAAN PENGECATAN",
+      "items": [
+        {
+          "nama": "Cat Tembok Interior",
+          "satuan": "m²",
+          "volume": 150,
+          "material": [
+            {
+              "jenis": "Cat Tembok Interior",
+              "volume": 15,
+              "satuan": "kaleng 5kg",
+              "harga_satuan": 85000,
+              "jumlah": 1275000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Cat + Pekerja",
+              "volume": 3,
+              "satuan": "hari",
+              "harga_satuan": 220000,
+              "jumlah": 675000
+            }
+          ],
+          "total_material": 1275000,
+          "total_upah": 675000,
+          "total": 1950000
+        },
+        {
+          "nama": "Cat Tembok Eksterior",
+          "satuan": "m²",
+          "volume": 75,
+          "material": [
+            {
+              "jenis": "Cat Tembok Eksterior",
+              "volume": 9,
+              "satuan": "kaleng 5kg",
+              "harga_satuan": 120000,
+              "jumlah": 1080000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Cat + Pekerja",
+              "volume": 1,
+              "satuan": "hari",
+              "harga_satuan": 220000,
+              "jumlah": 337500
+            }
+          ],
+          "total_material": 1080000,
+          "total_upah": 337500,
+          "total": 1417500
+        }
+      ],
+      "subtotal_material": 2355000,
+      "subtotal_upah": 1012500,
+      "subtotal": 3367500
+    },
+    {
+      "kategori": "J. PEKERJAAN SANITASI & PLUMBING",
+      "items": [
+        {
+          "nama": "Instalasi Sanitasi Lengkap",
+          "satuan": "paket",
+          "volume": 1,
+          "material": [
+            {
+              "jenis": "Kloset Duduk + Tutup",
+              "volume": 1,
+              "satuan": "unit",
+              "harga_satuan": 850000,
+              "jumlah": 850000
+            },
+            {
+              "jenis": "Wastafel",
+              "volume": 1,
+              "satuan": "unit",
+              "harga_satuan": 450000,
+              "jumlah": 450000
+            },
+            {
+              "jenis": "Shower + Keran",
+              "volume": 1,
+              "satuan": "set",
+              "harga_satuan": 600000,
+              "jumlah": 600000
+            },
+            {
+              "jenis": "Pipa PVC + Aksesoris",
+              "volume": 1,
+              "satuan": "paket",
+              "harga_satuan": 1500000,
+              "jumlah": 1500000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Plumbing + Pekerja",
+              "volume": 2,
+              "satuan": "hari",
+              "harga_satuan": 250000,
+              "jumlah": 600000
+            }
+          ],
+          "total_material": 3400000,
+          "total_upah": 600000,
+          "total": 4000000
+        },
+        {
+          "nama": "Septictank",
+          "satuan": "unit",
+          "volume": 1,
+          "material": [
+            {
+              "jenis": "Septictank Precast",
+              "volume": 1,
+              "satuan": "unit",
+              "harga_satuan": 2600000,
+              "jumlah": 2600000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Instalasi + Pekerja",
+              "volume": 1,
+              "satuan": "paket",
+              "harga_satuan": 500000,
+              "jumlah": 500000
+            }
+          ],
+          "total_material": 2600000,
+          "total_upah": 500000,
+          "total": 3100000
+        }
+      ],
+      "subtotal_material": 6000000,
+      "subtotal_upah": 1100000,
+      "subtotal": 7100000
+    },
+    {
+      "kategori": "K. PEKERJAAN INSTALASI LISTRIK",
+      "items": [
+        {
+          "nama": "Instalasi Listrik Lengkap",
+          "satuan": "paket",
+          "volume": 1,
+          "material": [
+            {
+              "jenis": "Kabel NYYHY",
+              "volume": 1,
+              "satuan": "paket",
+              "harga_satuan": 1000000,
+              "jumlah": 1000000
+            },
+            {
+              "jenis": "MCB Box + MCB",
+              "volume": 1,
+              "satuan": "paket",
+              "harga_satuan": 1050000,
+              "jumlah": 1050000
+            },
+            {
+              "jenis": "Saklar + Stop Kontak + Fitting",
+              "volume": 13,
+              "satuan": "unit",
+              "harga_satuan": 40000,
+              "jumlah": 520000
+            }
+          ],
+          "upah": [
+            {
+              "jenis": "Tukang Listrik + Pekerja",
+              "volume": 0,
+              "satuan": "hari",
+              "harga_satuan": 250000,
+              "jumlah": 156000
+            }
+          ],
+          "total_material": 2570000,
+          "total_upah": 156000,
+          "total": 2726000
+        }
+      ],
+      "subtotal_material": 2570000,
+      "subtotal_upah": 156000,
+      "subtotal": 2726000
+    }
+  ],
+  "ringkasan_biaya": {
+    "total_material": 49463199,
+    "total_upah": 20481000,
+    "subtotal_material_upah": 69944199,
+    "overhead_profit_10_persen": 6994420,
+    "ppn_11_persen": 7693862,
+    "grand_total": 84632481,
+    "biaya_per_meter": 3134536,
+    "persentase_material": 71,
+    "persentase_upah": 29
+  }
+}

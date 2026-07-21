@@ -8,4 +8,30 @@
     <color name="gray_light">#F5F5F5</color>
     <color name="gray_dark">#424242</color>
     <color name="gray_medium">#BDBDBD</color>
+
+    <!-- Pastel Color Palette -->
+    <color name="pastel_blue">#B4D4FF</color>
+    <color name="pastel_pink">#FFB6C1</color>
+    <color name="pastel_yellow">#FFFACD</color>
+    <color name="pastel_mint">#B4EEB4</color>
+    <color name="pastel_peach">#FFE5B4</color>
+    <color name="pastel_lavender">#E6E6FA</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#2C3E50</color>
+    <color name="text_medium">#5A6C7D</color>
+    <color name="text_light">#95A5A6</color>
+
+    <!-- Neutral Backgrounds -->
+    <color name="bg_neutral_light">#FAFAFA</color>
+    <color name="bg_neutral">#F5F5F5</color>
+
+    <!-- Pastel Item States -->
+    <color name="pastel_blue_light">#E3F2FD</color>
+    <color name="pastel_pink_light">#FCE4EC</color>
+    <color name="pastel_mint_light">#E8F5E9</color>
+    
+    <!-- Logout Color -->
+    <color name="logout_red">#FF0000</color>
+    <color name="logout_red_dark">#CC0000</color>
 </resources>

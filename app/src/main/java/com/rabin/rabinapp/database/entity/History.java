@@ -1,6 +1,7 @@
 package com.rabin.rabinapp.database.entity;
 
 import androidx.room.Entity;
+import androidx.room.Ignore;
 import androidx.room.PrimaryKey;
 import java.io.Serializable;
 import java.util.Date;
@@ -19,6 +20,7 @@ public class History implements Serializable {
     public History() {
     }
 
+    @Ignore
     public History(String title, long date, double totalAmount, String pdfPath, String excelPath) {
         this.title = title;
         this.date = date;
@@ -27,6 +29,7 @@ public class History implements Serializable {
         this.excelPath = excelPath;
     }
 
+    @Ignore
     public History(String title, long date, double totalAmount, String pdfPath, String excelPath, String itemsJson) {
         this.title = title;
         this.date = date;

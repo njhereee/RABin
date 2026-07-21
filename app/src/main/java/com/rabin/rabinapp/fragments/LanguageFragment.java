@@ -1,21 +1,23 @@
 package com.rabin.rabinapp.fragments;
 
-import android.content.Intent;
 import android.os.Bundle;
+import android.os.Handler;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-import com.rabin.rabinapp.MainActivity;
+import com.google.android.material.card.MaterialCardView;
 import com.rabin.rabinapp.R;
 import com.rabin.rabinapp.utils.LocaleHelper;
 
 public class LanguageFragment extends Fragment {
     private String currentLanguage;
+    private MaterialCardView cardIndonesian, cardEnglish;
+    private TextView ivIndonesianCheck, ivEnglishCheck;
 
     @Nullable
     @Override
@@ -27,71 +29,63 @@ public class LanguageFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
+        // Get current language
         currentLanguage = LocaleHelper.getLanguage(requireContext());
         Log.d("LanguageFragment", "Current language: " + currentLanguage);
 
-        // Show language selection dialog
-        showLanguageDialog();
+        // Initialize views
+        cardIndonesian = view.findViewById(R.id.cardIndonesian);
+        cardEnglish = view.findViewById(R.id.cardEnglish);
+        ivIndonesianCheck = view.findViewById(R.id.ivIndonesianCheck);
+        ivEnglishCheck = view.findViewById(R.id.ivEnglishCheck);
+
+        // Hide English card - aplikasi hanya menggunakan bahasa Indonesia
+        cardEnglish.setVisibility(View.GONE);
+
+        // Set current selection
+        updateSelection();
+
+        // Set click listeners - hanya bahasa Indonesia
+        cardIndonesian.setOnClickListener(v -> selectLanguage("id"));
     }
 
-    private void showLanguageDialog() {
-        String[] languages = {
-            getString(R.string.indonesian),
-            getString(R.string.english)
-        };
-
-        int selectedIndex = "in".equals(currentLanguage) ? 0 : 1;
-
-        new MaterialAlertDialogBuilder(requireContext())
-            .setTitle(R.string.select_language)
-            .setSingleChoiceItems(languages, selectedIndex, (dialog, which) -> {
-                String selectedLanguage = (which == 0) ? "in" : "en";
-                selectLanguage(selectedLanguage);
-                dialog.dismiss();
-            })
-            .setNegativeButton(android.R.string.cancel, (dialog, which) -> {
-                // Go back to previous fragment
-                if (getActivity() != null) {
-                    getActivity().onBackPressed();
-                }
-            })
-            .setOnCancelListener(dialog -> {
-                // Go back to previous fragment
-                if (getActivity() != null) {
-                    getActivity().onBackPressed();
-                }
-            })
-            .show();
+    private void updateSelection() {
+        // Aplikasi hanya menggunakan bahasa Indonesia
+        ivIndonesianCheck.setVisibility(View.VISIBLE);
+        ivEnglishCheck.setVisibility(View.GONE);
+        cardIndonesian.setCardBackgroundColor(getResources().getColor(R.color.pastel_blue_light, null));
+        // Force set language to Indonesian
+        if (!currentLanguage.equals("id")) {
+            LocaleHelper.setLocale(requireContext(), "id");
+        }
     }
 
     private void selectLanguage(String language) {
         Log.d("LanguageFragment", "selectLanguage called with: " + language);
         Log.d("LanguageFragment", "Current language: " + currentLanguage);
-        
+
         if (language.equals(currentLanguage)) {
-            Log.d("LanguageFragment", "Language already selected, doing nothing");
+            Log.d("LanguageFragment", "Language already selected");
             return;
         }
 
         // Save language preference
         Log.d("LanguageFragment", "Saving language preference: " + language);
         LocaleHelper.setLocale(requireContext(), language);
-        
+
         // Verify it was saved
         String savedLanguage = LocaleHelper.getLanguage(requireContext());
         Log.d("LanguageFragment", "Language saved, verification: " + savedLanguage);
 
-        // Force restart MainActivity to apply language change
+        // Recreate activity to apply language change
         if (getActivity() != null) {
-            Log.d("LanguageFragment", "Restarting MainActivity...");
-            Intent intent = new Intent(requireContext(), MainActivity.class);
-            intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-            startActivity(intent);
-            getActivity().finish();
-            
-            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.JELLY_BEAN) {
-                getActivity().finishAffinity();
-            }
+            Log.d("LanguageFragment", "Recreating activity...");
+
+            new Handler().postDelayed(() -> {
+                if (getActivity() != null) {
+                    getActivity().recreate();
+                }
+            }, 200);
         } else {
             Log.e("LanguageFragment", "Activity is null, cannot restart!");
         }

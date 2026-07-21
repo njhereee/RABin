@@ -1,35 +1,82 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/gray_light">
+    android:background="#FAFAFA"
+    android:padding="20dp">
 
-    <!-- Search Bar (Optional - bisa dihapus jika tidak diperlukan) -->
+    <!-- Header Section -->
+    <View
+        android:id="@+id/view"
+        android:layout_width="122dp"
+        android:layout_height="118dp"
+        android:layout_marginStart="-30dp"
+        android:layout_marginBottom="-30dp"
+        android:alpha="0.3"
+        android:background="@drawable/circle_accent_mint"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:id="@+id/decorativeTop2"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="-28dp"
+        android:layout_marginEnd="-28dp"
+        android:alpha="0.3"
+        android:background="@drawable/circle_accent_pink"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/input_manual_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_dark"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/input_manual_subtitle"
+        android:textSize="14sp"
+        android:textColor="@color/text_medium"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        android:layout_marginTop="4dp" />
+
+    <!-- Search Bar -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/searchCard"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="16dp"
-        android:layout_marginTop="16dp"
-        app:cardCornerRadius="12dp"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="16dp"
         app:cardElevation="2dp"
         app:cardBackgroundColor="@color/white"
+        app:strokeWidth="0dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitle">
 
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/searchLayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/search"
-            android:padding="4dp"
+            android:padding="8dp"
             app:startIconDrawable="@android:drawable/ic_menu_search"
-            app:startIconTint="@color/gray_secondary"
+            app:startIconTint="@color/text_medium"
             app:boxStrokeWidth="0dp"
             app:boxStrokeWidthFocused="0dp"
-            app:hintTextColor="@color/gray_secondary"
+            app:hintTextColor="@color/text_medium"
             style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -38,7 +85,7 @@
                 android:layout_height="wrap_content"
                 android:inputType="text"
                 android:textSize="15sp"
-                android:textColor="@color/gray_dark"
+                android:textColor="@color/text_dark"
                 android:imeOptions="actionSearch"
                 android:minHeight="48dp" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -48,12 +95,12 @@
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/cardMaterial"
         android:layout_width="0dp"
-        android:layout_height="120dp"
-        android:layout_marginHorizontal="20dp"
-        android:layout_marginTop="32dp"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="6dp"
-        app:cardBackgroundColor="@color/white"
+        android:layout_height="140dp"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="#FFE5B4"
+        app:strokeWidth="0dp"
         android:clickable="true"
         android:focusable="true"
         android:foreground="?attr/selectableItemBackground"
@@ -61,41 +108,90 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/searchCard">
 
-        <LinearLayout
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:orientation="vertical"
-            android:gravity="center"
             android:padding="24dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Material"
-                android:textSize="24sp"
-                android:textStyle="bold"
-                android:textColor="@color/gray_dark" />
+            <!-- Icon Circle -->
+
+            <!-- Icon Text -->
+
+            <!-- Content -->
+            <View
+                android:id="@+id/iconMaterial"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/circle_icon_background"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Bahan &amp; Material"
-                android:textSize="14sp"
-                android:textColor="@color/gray_secondary"
-                android:layout_marginTop="4dp" />
-        </LinearLayout>
+                android:text="🧱"
+                android:textSize="28sp"
+                app:layout_constraintBottom_toBottomOf="@id/iconMaterial"
+                app:layout_constraintEnd_toEndOf="@id/iconMaterial"
+                app:layout_constraintHorizontal_bias="0.571"
+                app:layout_constraintStart_toStartOf="@id/iconMaterial"
+                app:layout_constraintTop_toTopOf="@id/iconMaterial"
+                app:layout_constraintVertical_bias="0.388" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                app:layout_constraintStart_toEndOf="@id/iconMaterial"
+                app:layout_constraintEnd_toStartOf="@id/arrowMaterial"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/material_title"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/material_subtitle"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_medium"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <!-- Arrow -->
+            <TextView
+                android:id="@+id/arrowMaterial"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="36sp"
+                android:textColor="@color/text_dark"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
     </com.google.android.material.card.MaterialCardView>
 
     <!-- Service Button Card -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/cardService"
         android:layout_width="0dp"
-        android:layout_height="120dp"
-        android:layout_marginHorizontal="20dp"
-        android:layout_marginTop="20dp"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="6dp"
-        app:cardBackgroundColor="@color/white"
+        android:layout_height="140dp"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="#B4EEB4"
+        app:strokeWidth="0dp"
         android:clickable="true"
         android:focusable="true"
         android:foreground="?attr/selectableItemBackground"
@@ -103,45 +199,91 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/cardMaterial">
 
-        <LinearLayout
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:orientation="vertical"
-            android:gravity="center"
             android:padding="24dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Jasa"
-                android:textSize="24sp"
-                android:textStyle="bold"
-                android:textColor="@color/gray_dark" />
+            <!-- Icon Circle -->
+
+            <!-- Icon Text -->
+            <View
+                android:id="@+id/iconService"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/circle_icon_background_green"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Tenaga Kerja"
-                android:textSize="14sp"
-                android:textColor="@color/gray_secondary"
-                android:layout_marginTop="4dp" />
-        </LinearLayout>
+                android:text="👷"
+                android:textSize="28sp"
+                app:layout_constraintTop_toTopOf="@id/iconService"
+                app:layout_constraintBottom_toBottomOf="@id/iconService"
+                app:layout_constraintStart_toStartOf="@id/iconService"
+                app:layout_constraintEnd_toEndOf="@id/iconService" />
+
+            <!-- Content -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                app:layout_constraintStart_toEndOf="@id/iconService"
+                app:layout_constraintEnd_toStartOf="@id/arrowService"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/service_title"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/service_subtitle"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_medium"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <!-- Arrow -->
+            <TextView
+                android:id="@+id/arrowService"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="36sp"
+                android:textColor="@color/text_dark"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
     </com.google.android.material.card.MaterialCardView>
 
-    <!-- Summary Button (Optional - untuk langsung ke summary) -->
+    <!-- Summary Button -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSummary"
         android:layout_width="0dp"
         android:layout_height="56dp"
-        android:text="Lihat Ringkasan"
+        android:text="@string/view_summary"
         android:textSize="16sp"
         android:textStyle="bold"
-        android:backgroundTint="@color/gray_dark"
-        android:textColor="@color/white"
-        app:cornerRadius="14dp"
+        android:backgroundTint="#E6E6FA"
+        android:textColor="@color/text_dark"
+        app:cornerRadius="20dp"
         app:elevation="4dp"
-        android:layout_marginHorizontal="20dp"
-        android:layout_marginTop="32dp"
+        android:layout_marginTop="24dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/cardService" />

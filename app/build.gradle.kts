@@ -35,6 +35,7 @@ android {
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
+            excludes += "/META-INF/*.kotlin_module"
         }
     }
 }
@@ -67,6 +68,12 @@ dependencies {
     // Apache POI for Excel
     implementation("org.apache.poi:poi:5.2.4")
     implementation("org.apache.poi:poi-ooxml:5.2.4")
+    
+    // XML Pull Parser (required by POI on Android)
+    implementation("com.fasterxml:aalto-xml:1.3.2")
+    
+    // Commons Compress (required by POI)
+    implementation("org.apache.commons:commons-compress:1.24.0")
     
     // BCrypt for password hashing
     implementation("org.mindrot:jbcrypt:0.4")

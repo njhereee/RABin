@@ -682,6 +682,129 @@ public class ManualInputViewModel extends AndroidViewModel {
         return summaryItems;
     }
 
+    /**
+     * Load data from HouseType and auto-fill materials and services
+     */
+    public void loadFromHouseType(long houseTypeId) {
+        executorService.execute(() -> {
+            try {
+                com.rabin.rabinapp.repository.HouseTypeRepository houseTypeRepo = 
+                        new com.rabin.rabinapp.repository.HouseTypeRepository(getApplication());
+                
+                List<com.rabin.rabinapp.database.entity.HouseTypeMaterial> houseMaterials = 
+                        houseTypeRepo.getMaterialsByHouseTypeId(houseTypeId);
+                List<com.rabin.rabinapp.database.entity.HouseTypeLabor> houseLabors = 
+                        houseTypeRepo.getLaborsByHouseTypeId(houseTypeId);
+                
+                // Get current materials and services
+                List<MaterialItem> currentMaterials = materials.getValue();
+                List<ServiceItem> currentServices = services.getValue();
+                
+                if (currentMaterials == null || currentServices == null) {
+                    Log.w(TAG, "Materials or services not loaded yet, cannot auto-fill");
+                    return;
+                }
+                
+                // Create maps for quick lookup - use multiple keys for flexible matching
+                java.util.Map<String, MaterialItem> materialMap = new java.util.HashMap<>();
+                for (MaterialItem item : currentMaterials) {
+                    // Add exact match key
+                    String exactKey = item.getName().toLowerCase().trim() + "|" + item.getUnit().toLowerCase().trim();
+                    materialMap.put(exactKey, item);
+                    
+                    // Add name-only key for partial matching
+                    String nameKey = item.getName().toLowerCase().trim();
+                    if (!materialMap.containsKey(nameKey)) {
+                        materialMap.put(nameKey, item);
+                    }
+                }
+                
+                java.util.Map<String, ServiceItem> serviceMap = new java.util.HashMap<>();
+                for (ServiceItem item : currentServices) {
+                    // Add exact match key
+                    String exactKey = item.getName().toLowerCase().trim() + "|" + item.getUnit().toLowerCase().trim();
+                    serviceMap.put(exactKey, item);
+                    
+                    // Add name-only key for partial matching
+                    String nameKey = item.getName().toLowerCase().trim();
+                    if (!serviceMap.containsKey(nameKey)) {
+                        serviceMap.put(nameKey, item);
+                    }
+                }
+                
+                // Match and set quantities for materials
+                int matchedMaterials = 0;
+                int unmatchedMaterials = 0;
+                for (com.rabin.rabinapp.database.entity.HouseTypeMaterial houseMaterial : houseMaterials) {
+                    String exactKey = houseMaterial.getName().toLowerCase().trim() + "|" + houseMaterial.getUnit().toLowerCase().trim();
+                    String nameKey = houseMaterial.getName().toLowerCase().trim();
+                    
+                    MaterialItem matchedItem = null;
+                    if (materialMap.containsKey(exactKey)) {
+                        matchedItem = materialMap.get(exactKey);
+                    } else if (materialMap.containsKey(nameKey)) {
+                        matchedItem = materialMap.get(nameKey);
+                    }
+                    
+                    if (matchedItem != null) {
+                        // Convert double quantity to int (round to nearest)
+                        int quantity = (int) Math.round(houseMaterial.getQuantity());
+                        matchedItem.setQuantity(matchedItem.getQuantity() + quantity); // Add to existing quantity
+                        matchedMaterials++;
+                        Log.d(TAG, "Matched material: " + houseMaterial.getName() + " -> " + matchedItem.getName() + " (qty: " + quantity + ")");
+                    } else {
+                        unmatchedMaterials++;
+                        Log.w(TAG, "No match found for material: " + houseMaterial.getName() + " (" + houseMaterial.getUnit() + ")");
+                    }
+                }
+                
+                // Match and set quantities for services/labors
+                int matchedServices = 0;
+                int unmatchedServices = 0;
+                for (com.rabin.rabinapp.database.entity.HouseTypeLabor houseLabor : houseLabors) {
+                    String exactKey = houseLabor.getName().toLowerCase().trim() + "|" + houseLabor.getUnit().toLowerCase().trim();
+                    String nameKey = houseLabor.getName().toLowerCase().trim();
+                    
+                    ServiceItem matchedItem = null;
+                    if (serviceMap.containsKey(exactKey)) {
+                        matchedItem = serviceMap.get(exactKey);
+                    } else if (serviceMap.containsKey(nameKey)) {
+                        matchedItem = serviceMap.get(nameKey);
+                    }
+                    
+                    if (matchedItem != null) {
+                        // Convert double quantity to int (round to nearest)
+                        int quantity = (int) Math.round(houseLabor.getQuantity());
+                        matchedItem.setQuantity(matchedItem.getQuantity() + quantity); // Add to existing quantity
+                        matchedServices++;
+                        Log.d(TAG, "Matched labor: " + houseLabor.getName() + " -> " + matchedItem.getName() + " (qty: " + quantity + ")");
+                    } else {
+                        unmatchedServices++;
+                        Log.w(TAG, "No match found for labor: " + houseLabor.getName() + " (" + houseLabor.getUnit() + ")");
+                    }
+                }
+                
+                // Update LiveData
+                materialsWithQuantity.postValue(new ArrayList<>(currentMaterials));
+                servicesWithQuantity.postValue(new ArrayList<>(currentServices));
+                
+                Log.d(TAG, "Auto-filled from HouseType: " + matchedMaterials + " materials matched, " + 
+                      unmatchedMaterials + " unmatched; " + matchedServices + " services matched, " + 
+                      unmatchedServices + " unmatched");
+                
+                // Show toast with results
+                String resultMsg = "Auto-fill: " + matchedMaterials + " material, " + matchedServices + " upah";
+                if (unmatchedMaterials > 0 || unmatchedServices > 0) {
+                    resultMsg += " (" + (unmatchedMaterials + unmatchedServices) + " tidak ditemukan)";
+                }
+                android.widget.Toast.makeText(getApplication(), resultMsg, android.widget.Toast.LENGTH_LONG).show();
+                
+            } catch (Exception e) {
+                Log.e(TAG, "Error loading from HouseType: " + e.getMessage(), e);
+            }
+        });
+    }
+
     @Override
     protected void onCleared() {
         super.onCleared();

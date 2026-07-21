@@ -1,9 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">RABin</string>
-    
+
     <!-- Intro -->
     <string name="loading">Memuat…</string>
-    
+
     <!-- Login & Register -->
     <string name="login">Masuk</string>
     <string name="register">Daftar</string>
@@ -15,67 +16,90 @@
     <string name="register_title">Buat Akun</string>
     <string name="already_have_account">Sudah punya akun? Masuk</string>
     <string name="dont_have_account">Belum punya akun? Daftar</string>
-    
+
+    <!-- Home Fragment -->
+    <string name="home">Beranda</string>
+    <string name="home_title">Hitung RAB Bangunan</string>
+    <string name="home_subtitle">Pilih metode perhitungan yang sesuai</string>
+    <string name="location_label">📍 Lokasi Proyek</string>
+    <string name="calculation_method_label">⚡ Metode Perhitungan</string>
+    <string name="input_manual_description">Input material secara manual</string>
+    <string name="building_template_description">Gunakan template bangunan</string>
+
     <!-- Home -->
-    <string name="select_location">Pilih Lokasi</string>
     <string name="jakarta">Jakarta</string>
     <string name="riau">Riau</string>
     <string name="input_manual">Input Manual</string>
     <string name="choose_building_type">Pilih Tipe Bangunan (Referensi)</string>
-    
+
     <!-- Input Manual -->
     <string name="materials">Bahan</string>
     <string name="labor">Tenaga Kerja</string>
     <string name="items_selected">Item Terpilih</string>
     <string name="total">Total</string>
     <string name="next">LANJUT</string>
-    
+
     <!-- Summary -->
     <string name="summary">Ringkasan</string>
     <string name="generate_pdf">Buat PDF</string>
+    <string name="generating_pdf">Membuat PDF...</string>
+    <string name="failed_generate_pdf">Gagal membuat file PDF. Periksa log untuk detail.</string>
     <string name="generate_excel">Buat Excel</string>
+    <string name="generating_excel">Membuat Excel...</string>
     <string name="project_name">Nama Proyek</string>
-    
+
     <!-- History -->
     <string name="history">Riwayat</string>
     <string name="view">Lihat</string>
     <string name="no_history">Tidak ada riwayat tersedia</string>
-    
+
+    <!-- Location -->
+    <string name="location">Lokasi</string>
+    <string name="select_location">Pilih Lokasi</string>
+    <string name="current_location">Lokasi Saat Ini: %1$s</string>
+
+    <!-- Language -->
+    <string name="language">Bahasa</string>
+    <string name="current_language">Bahasa Saat Ini: %1$s</string>
+    <string name="select_language">Pilih Bahasa</string>
+    <string name="language_subtitle">Pilih bahasa yang Anda inginkan</string>
+    <string name="indonesian">Bahasa Indonesia</string>
+    <string name="indonesian_subtitle">Bahasa Indonesia</string>
+    <string name="english">Bahasa Inggris</string>
+    <string name="english_subtitle">English</string>
+    <string name="search">Cari</string>
+    <string name="scroll_to_top">Gulir ke atas</string>
+
     <!-- Profile -->
     <string name="profile">Profil</string>
     <string name="change_username">Ubah Nama Pengguna</string>
     <string name="change_language">Ubah Bahasa</string>
     <string name="change_password">Ubah Kata Sandi</string>
     <string name="logout">Keluar</string>
-    
+
     <!-- Change Password -->
     <string name="current_password">Kata Sandi Saat Ini</string>
     <string name="new_password">Kata Sandi Baru</string>
     <string name="confirm_new_password">Konfirmasi Kata Sandi Baru</string>
     <string name="save">Simpan</string>
-    
-    <!-- Language -->
-    <string name="select_language">Pilih Bahasa</string>
-    <string name="indonesian">Bahasa Indonesia</string>
-    <string name="english">Bahasa Inggris</string>
-    
+
     <!-- Logout -->
     <string name="logout_confirmation">Apakah Anda yakin ingin keluar?</string>
     <string name="yes">Ya</string>
     <string name="no">Tidak</string>
-    
+
     <!-- Errors -->
     <string name="error_email_required">Email harus diisi</string>
     <string name="error_password_required">Kata sandi harus diisi</string>
     <string name="error_password_mismatch">Kata sandi tidak cocok</string>
     <string name="error_invalid_credentials">Email atau kata sandi tidak valid</string>
     <string name="error_email_exists">Email sudah terdaftar</string>
-    
+
     <!-- Success -->
     <string name="success_registered">Pendaftaran berhasil</string>
     <string name="success_password_changed">Kata sandi berhasil diubah</string>
     <string name="success_username_changed">Nama pengguna berhasil diubah</string>
-    
+
     <!-- Reference / Building Type -->
     <string name="reference_title">Pilih Tipe Bangunan</string>
     <string name="rumah_tinggal">Rumah Tinggal</string>
@@ -100,4 +124,99 @@
     <string name="error_area_required">Luas bangunan harus diisi</string>
     <string name="error_area_invalid">Luas bangunan harus lebih dari 0</string>
     <string name="loading_template">Memuat template…</string>
+
+    <!-- Drawer -->
+    <string name="not_logged">Belum Masuk</string>
+    <string name="navigation_drawer_open">Buka menu navigasi</string>
+    <string name="navigation_drawer_close">Tutup menu navigasi</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil Saya</string>
+    <string name="profile_subtitle">Kelola informasi akun Anda</string>
+    <string name="settings">Pengaturan</string>
+
+    <!-- Change Username -->
+    <string name="change_username_title">Ubah Username</string>
+    <string name="change_username_subtitle">Pilih username baru yang unik dan mudah diingat</string>
+    <string name="new_username">Username Baru</string>
+    <string name="username_hint">Contoh: johndoe123</string>
+    <string name="username_info">Username harus unik, minimal 3 karakter, dan tidak boleh sama dengan username saat ini</string>
+    <string name="username_required">Username tidak boleh kosong</string>
+    <string name="username_min_length">Username minimal 3 karakter</string>
+    <string name="username_same">Username baru harus berbeda dengan username saat ini</string>
+
+    <!-- Change Password -->
+    <string name="change_password_title">Ubah Password</string>
+    <string name="change_password_subtitle">Pastikan password baru Anda kuat dan mudah diingat</string>
+    <string name="current_password_hint">Masukkan password saat ini</string>
+    <string name="new_password_hint">Contoh: PasswordBaru123!</string>
+    <string name="confirm_password_hint">Ulangi password baru</string>
+    <string name="password_info">Gunakan kombinasi huruf besar, kecil, angka, dan simbol untuk password yang lebih aman</string>
+
+    <!-- House Type -->
+    <string name="house_type_title">Tipe Rumah</string>
+    <string name="house_type_subtitle">Pilih atau import tipe rumah dari JSON</string>
+    <string name="import_data">Import Data dari JSON</string>
+    <string name="no_house_type_data">Belum ada data tipe rumah</string>
+    <string name="import_instruction">Klik tombol Import untuk memuat data dari JSON</string>
+    <string name="loading_house_type">Memuat data tipe rumah...</string>
+
+    <!-- Summary -->
+    <string name="no_data_to_export">Tidak ada data untuk diekspor</string>
+    <string name="pdf_not_found">File PDF tidak ditemukan</string>
+    <string name="pdf_generated">PDF berhasil dibuat</string>
+    <string name="no_pdf_viewer">Tidak ada aplikasi pembaca PDF</string>
+    <string name="excel_not_found">File Excel tidak ditemukan</string>
+    <string name="excel_generated">Excel berhasil dibuat</string>
+    <string name="no_excel_viewer">Tidak ada aplikasi pembaca Excel</string>
+    <string name="saved_to_history">Disimpan ke riwayat</string>
+    <string name="failed_generate_excel">Gagal membuat file Excel. Periksa log untuk detail.</string>
+
+    <!-- History -->
+    <string name="history_not_found">Data riwayat tidak ditemukan</string>
+    <string name="file_opened">%1$s berhasil dibuka</string>
+    <string name="no_file_viewer">Tidak ada aplikasi pembaca %1$s</string>
+    <string name="file_not_found">File %1$s tidak ditemukan</string>
+
+    <!-- Common -->
+    <string name="hello">Halo, %1$s</string>
+    <string name="total_label">Total</string>
+    <string name="material_label">Material</string>
+    <string name="labor_label">Upah</string>
+    <string name="unit_label">Unit</string>
+    <string name="room_label">Kamar</string>
+    <string name="building_area">Luas Bangunan</string>
+    <string name="description">Deskripsi</string>
+    <string name="type">Tipe</string>
+    <string name="room_format">%1$d KT / %2$d KM</string>
+    <string name="total_with_label">Total: %1$s</string>
+    <string name="material_with_label">Material: %1$s</string>
+    <string name="labor_with_label">Upah: %1$s</string>
+    <string name="unit_with_label">Unit: %1$s</string>
+    <string name="price_per_unit">%1$s / %2$s</string>
+    <string name="loading_data">Memuat data %1$s...</string>
+
+    <!-- Input Manual -->
+    <string name="input_manual_title">Input Manual</string>
+    <string name="input_manual_subtitle">Pilih kategori untuk menambahkan item</string>
+    <string name="material_title">Material</string>
+    <string name="material_subtitle">Bahan &amp; Material Bangunan</string>
+    <string name="service_title">Jasa</string>
+    <string name="service_subtitle">Tenaga Kerja &amp; Upah</string>
+    <string name="view_summary">Lihat Ringkasan</string>
+
+    <!-- House Type Detail -->
+    <string name="work_detail_title">Detail Pekerjaan</string>
+    <string name="subtotal_material">Subtotal Material</string>
+    <string name="subtotal_upah">Subtotal Upah</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="subtotal_material_upah">Subtotal Material + Upah</string>
+    <string name="overhead_profit">Overhead &amp; Profit (10%)</string>
+    <string name="ppn">PPN (11%)</string>
+    <string name="biaya_per_meter">Biaya per m²</string>
+    <string name="persentase_material">Persentase Material</string>
+    <string name="persentase_upah">Persentase Upah</string>
+    <string name="ringkasan_biaya">Ringkasan Biaya</string>
+    <string name="failed_load_detail">Gagal memuat data detail</string>
+    <string name="invalid_house_type">Tipe rumah tidak valid</string>
 </resources>

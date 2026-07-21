@@ -21,7 +21,7 @@ public class JSONLoader {
 
     public static List<MaterialItem> loadMaterials(Context context, String location) {
         // Default to Indonesian if no language specified
-        return loadMaterials(context, location, "in");
+        return loadMaterials(context, location, "id");
     }
 
     public static List<MaterialItem> loadMaterials(Context context, String location, String lang) {
@@ -29,16 +29,10 @@ public class JSONLoader {
         InputStream is = null;
         try {
             // Normalize location and language
-            // Format: materials_jakarta_id.json, materials_jakarta_en.json
-            //         materials_riau_id.json, materials_riau_en.json
+            // Format: materials_jakarta_id.json, materials_riau_id.json
+            // Aplikasi hanya menggunakan bahasa Indonesia
             String locationLower = location.toLowerCase().trim();
-            String langLower = lang.toLowerCase().trim();
-            
-            // Ensure language code is correct: "id" for Indonesian, "en" for English
-            // Convert "in" to "id" if needed (Android locale code vs our file naming)
-            if (langLower.equals("in")) {
-                langLower = "id";
-            }
+            String langLower = "id"; // Selalu gunakan bahasa Indonesia
             
             String resourceName = "materials_" + locationLower + "_" + langLower;
             
@@ -53,23 +47,8 @@ public class JSONLoader {
                     context.getPackageName()
             );
             
-            // Fallback 1: Try fallback language (id if en, en if id)
-            if (resId == 0) {
-                String fallbackLang = langLower.equals("en") ? "id" : "en";
-                String fallbackResourceName = "materials_" + locationLower + "_" + fallbackLang;
-                Log.d(TAG, "Primary file not found, trying fallback: " + fallbackResourceName + ".json");
-                
-                resId = context.getResources().getIdentifier(
-                        fallbackResourceName,
-                        "raw",
-                        context.getPackageName()
-                );
-                
-                if (resId != 0) {
-                    resourceName = fallbackResourceName;
-                    Log.d(TAG, "✓ Using fallback language file: " + fallbackResourceName + ".json");
-                }
-            }
+            // Fallback 1: Try default file (without language suffix) - hanya untuk kompatibilitas
+            // Tidak perlu fallback ke bahasa lain karena aplikasi hanya menggunakan bahasa Indonesia
             
             // Fallback 2: Try default file (without language suffix)
             if (resId == 0) {
@@ -91,8 +70,7 @@ public class JSONLoader {
             if (resId == 0) {
                 Log.e(TAG, "✗ ERROR: Resource not found!");
                 Log.e(TAG, "Expected file: res/raw/" + resourceName + ".json");
-                Log.e(TAG, "Tried primary: materials_" + locationLower + "_" + langLower + ".json");
-                Log.e(TAG, "Tried fallback: materials_" + locationLower + "_" + (langLower.equals("en") ? "id" : "en") + ".json");
+                Log.e(TAG, "Tried primary: materials_" + locationLower + "_id.json");
                 Log.e(TAG, "Tried default: materials_" + locationLower + ".json");
                 return materials;
             }
@@ -239,7 +217,7 @@ public class JSONLoader {
 
     public static List<ServiceItem> loadServices(Context context, String location) {
         // Default to Indonesian if no language specified
-        return loadServices(context, location, "in");
+        return loadServices(context, location, "id");
     }
 
     public static List<ServiceItem> loadServices(Context context, String location, String lang) {
@@ -247,16 +225,10 @@ public class JSONLoader {
         InputStream is = null;
         try {
             // Normalize location and language
-            // Format: services_jakarta_id.json, services_jakarta_en.json
-            //         services_riau_id.json, services_riau_en.json
+            // Format: services_jakarta_id.json, services_riau_id.json
+            // Aplikasi hanya menggunakan bahasa Indonesia
             String locationLower = location.toLowerCase().trim();
-            String langLower = lang.toLowerCase().trim();
-            
-            // Ensure language code is correct: "id" for Indonesian, "en" for English
-            // Convert "in" to "id" if needed (Android locale code vs our file naming)
-            if (langLower.equals("in")) {
-                langLower = "id";
-            }
+            String langLower = "id"; // Selalu gunakan bahasa Indonesia
             
             String resourceName = "services_" + locationLower + "_" + langLower;
             
@@ -271,23 +243,8 @@ public class JSONLoader {
                     context.getPackageName()
             );
             
-            // Fallback 1: Try fallback language (id if en, en if id)
-            if (resId == 0) {
-                String fallbackLang = langLower.equals("en") ? "id" : "en";
-                String fallbackResourceName = "services_" + locationLower + "_" + fallbackLang;
-                Log.d(TAG, "Primary file not found, trying fallback: " + fallbackResourceName + ".json");
-                
-                resId = context.getResources().getIdentifier(
-                        fallbackResourceName,
-                        "raw",
-                        context.getPackageName()
-                );
-                
-                if (resId != 0) {
-                    resourceName = fallbackResourceName;
-                    Log.d(TAG, "✓ Using fallback language file: " + fallbackResourceName + ".json");
-                }
-            }
+            // Fallback 1: Try default file (without language suffix) - hanya untuk kompatibilitas
+            // Tidak perlu fallback ke bahasa lain karena aplikasi hanya menggunakan bahasa Indonesia
             
             // Fallback 2: Try default file (without language suffix)
             if (resId == 0) {
@@ -309,8 +266,7 @@ public class JSONLoader {
             if (resId == 0) {
                 Log.e(TAG, "✗ ERROR: Resource not found!");
                 Log.e(TAG, "Expected file: res/raw/" + resourceName + ".json");
-                Log.e(TAG, "Tried primary: services_" + locationLower + "_" + langLower + ".json");
-                Log.e(TAG, "Tried fallback: services_" + locationLower + "_" + (langLower.equals("en") ? "id" : "en") + ".json");
+                Log.e(TAG, "Tried primary: services_" + locationLower + "_id.json");
                 Log.e(TAG, "Tried default: services_" + locationLower + ".json");
                 return services;
             }
@@ -346,34 +302,8 @@ public class JSONLoader {
                 // Try fallback files
                 Log.w(TAG, "Attempting to use fallback files...");
                 
-                // Fallback 1: Try fallback language
-                String fallbackLang = langLower.equals("en") ? "id" : "en";
-                String fallbackResourceName = "services_" + locationLower + "_" + fallbackLang;
-                int fallbackResId = context.getResources().getIdentifier(
-                    fallbackResourceName,
-                    "raw",
-                    context.getPackageName()
-                );
-                
-                if (fallbackResId != 0) {
-                    Log.d(TAG, "Trying fallback language file: " + fallbackResourceName + ".json");
-                    try {
-                        is = context.getResources().openRawResource(fallbackResId);
-                        BufferedReader fallbackReader = new BufferedReader(
-                            new InputStreamReader(is, StandardCharsets.UTF_8),
-                            8192
-                        );
-                        jsonObject = gson.fromJson(fallbackReader, JsonObject.class);
-                        fallbackReader.close();
-                        is.close();
-                        Log.d(TAG, "✓ Successfully loaded fallback language file: " + fallbackResourceName + ".json");
-                    } catch (Exception fallbackError) {
-                        Log.e(TAG, "✗ Fallback language file also failed: " + fallbackError.getMessage());
-                        is = null;
-                    }
-                }
-                
-                // Fallback 2: Try default file (without language suffix)
+                // Fallback: Try default file (without language suffix) - hanya untuk kompatibilitas
+                // Tidak perlu fallback ke bahasa lain karena aplikasi hanya menggunakan bahasa Indonesia
                 if (jsonObject == null) {
                     String defaultResourceName = "services_" + locationLower;
                     int defaultResId = context.getResources().getIdentifier(

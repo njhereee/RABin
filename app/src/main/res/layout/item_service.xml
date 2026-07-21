@@ -6,9 +6,10 @@
     android:layout_marginHorizontal="12dp"
     android:layout_marginVertical="6dp"
     app:cardCornerRadius="16dp"
-    app:cardElevation="4dp"
+    app:cardElevation="2dp"
     app:cardBackgroundColor="@color/white"
-    app:strokeWidth="0dp">
+    app:strokeWidth="1dp"
+    app:strokeColor="#F0F0F0">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -21,12 +22,12 @@
             android:id="@+id/tvServiceName"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="16sp"
+            android:textSize="15sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_dark"
+            android:textColor="@color/text_dark"
             android:maxLines="3"
             android:ellipsize="end"
-            android:lineSpacingExtra="4dp" />
+            android:lineSpacingExtra="2dp" />
 
         <!-- Price -->
         <TextView
@@ -34,9 +35,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:textSize="15sp"
+            android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_primary" />
+            android:textColor="#4ECDC4" />
 
         <!-- Unit and Quantity Row -->
         <LinearLayout
@@ -52,21 +53,21 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:textSize="13sp"
-                android:textColor="@color/gray_secondary"
+                android:textColor="@color/text_medium"
                 android:text="Unit: " />
 
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="100dp"
                 android:layout_height="wrap_content"
                 android:hint="Qty"
-                app:boxCornerRadiusTopStart="8dp"
-                app:boxCornerRadiusTopEnd="8dp"
-                app:boxCornerRadiusBottomStart="8dp"
-                app:boxCornerRadiusBottomEnd="8dp"
+                app:boxCornerRadiusTopStart="10dp"
+                app:boxCornerRadiusTopEnd="10dp"
+                app:boxCornerRadiusBottomStart="10dp"
+                app:boxCornerRadiusBottomEnd="10dp"
                 app:boxStrokeWidth="1.5dp"
-                app:boxStrokeColor="@color/gray_medium"
-                app:hintTextColor="@color/gray_secondary"
-                app:boxBackgroundColor="@color/white"
+                app:boxStrokeColor="#B4EEB4"
+                app:hintTextColor="@color/text_medium"
+                app:boxBackgroundColor="#F0FFF0"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
 
                 <com.google.android.material.textfield.TextInputEditText
@@ -76,12 +77,11 @@
                     android:inputType="number"
                     android:text="0"
                     android:textSize="14sp"
-                    android:textColor="@color/gray_dark"
+                    android:textColor="@color/text_dark"
                     android:textStyle="bold"
                     android:gravity="center"
                     android:minHeight="44dp"
-                    android:paddingStart="8dp"
-                    android:paddingEnd="8dp" />
+                    android:paddingHorizontal="8dp" />
             </com.google.android.material.textfield.TextInputLayout>
         </LinearLayout>
     </LinearLayout>

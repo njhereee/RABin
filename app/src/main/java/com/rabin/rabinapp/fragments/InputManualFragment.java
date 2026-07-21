@@ -45,7 +45,7 @@ public class InputManualFragment extends Fragment {
         viewModel = new ViewModelProvider(requireActivity()).get(ManualInputViewModel.class);
         android.util.Log.d("InputManualFragment", "ViewModel obtained");
 
-        // Always ensure data is loaded
+        // Always ensure data is loaded first
         android.util.Log.d("InputManualFragment", "Checking data availability...");
         
         // Check current values
@@ -61,19 +61,53 @@ public class InputManualFragment extends Fragment {
                 currentMaterials.size() + ", Services: " + currentServices.size());
         }
         
-        // Observe materials to ensure data is loaded
-        viewModel.materials.observe(getViewLifecycleOwner(), materials -> {
-            if (materials != null && !materials.isEmpty()) {
-                android.util.Log.d("InputManualFragment", "Materials loaded: " + materials.size() + " items");
-            }
-        });
-        
-        // Observe services to ensure data is loaded
-        viewModel.services.observe(getViewLifecycleOwner(), services -> {
-            if (services != null && !services.isEmpty()) {
-                android.util.Log.d("InputManualFragment", "Services loaded: " + services.size() + " items");
-            }
-        });
+        // Check if houseTypeId is passed (from HouseTypeFragment)
+        Bundle args = getArguments();
+        if (args != null && args.containsKey("houseTypeId")) {
+            long houseTypeId = args.getLong("houseTypeId");
+            String houseType = args.getString("houseType", "");
+            android.util.Log.d("InputManualFragment", "House type selected: " + houseType + " (ID: " + houseTypeId + ")");
+            
+            // Wait for both materials and services to be loaded, then auto-fill
+            final long finalHouseTypeId = houseTypeId;
+            final boolean[] materialsLoaded = {false};
+            final boolean[] servicesLoaded = {false};
+            
+            viewModel.materials.observe(getViewLifecycleOwner(), materials -> {
+                if (materials != null && !materials.isEmpty()) {
+                    android.util.Log.d("InputManualFragment", "Materials loaded: " + materials.size() + " items");
+                    materialsLoaded[0] = true;
+                    if (materialsLoaded[0] && servicesLoaded[0]) {
+                        android.util.Log.d("InputManualFragment", "Both materials and services loaded, auto-filling from house type...");
+                        viewModel.loadFromHouseType(finalHouseTypeId);
+                    }
+                }
+            });
+            
+            viewModel.services.observe(getViewLifecycleOwner(), services -> {
+                if (services != null && !services.isEmpty()) {
+                    android.util.Log.d("InputManualFragment", "Services loaded: " + services.size() + " items");
+                    servicesLoaded[0] = true;
+                    if (materialsLoaded[0] && servicesLoaded[0]) {
+                        android.util.Log.d("InputManualFragment", "Both materials and services loaded, auto-filling from house type...");
+                        viewModel.loadFromHouseType(finalHouseTypeId);
+                    }
+                }
+            });
+        } else {
+            // Observe materials and services normally (without auto-fill)
+            viewModel.materials.observe(getViewLifecycleOwner(), materials -> {
+                if (materials != null && !materials.isEmpty()) {
+                    android.util.Log.d("InputManualFragment", "Materials loaded: " + materials.size() + " items");
+                }
+            });
+            
+            viewModel.services.observe(getViewLifecycleOwner(), services -> {
+                if (services != null && !services.isEmpty()) {
+                    android.util.Log.d("InputManualFragment", "Services loaded: " + services.size() + " items");
+                }
+            });
+        }
 
         // Setup click listeners
         if (cardMaterial != null) {

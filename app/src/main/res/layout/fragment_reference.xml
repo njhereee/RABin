@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/gray_light"
+    android:background="#FAFAFA"
     android:fillViewport="false"
     android:scrollbars="vertical"
     android:fadeScrollbars="false">
@@ -12,17 +12,25 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="16dp">
+        android:padding="20dp">
 
-        <!-- Title -->
+        <!-- Header Section -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/reference_title"
+            android:text="🏘️ Pilih Tipe Bangunan"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_dark"
-            android:layout_marginBottom="16dp" />
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pilih template yang sesuai dengan proyek Anda"
+            android:textSize="14sp"
+            android:textColor="@color/text_medium"
+            android:layout_marginBottom="20dp" />
 
         <!-- Search Bar -->
         <com.google.android.material.textfield.TextInputLayout
@@ -30,8 +38,14 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="Cari tipe bangunan..."
-            android:layout_marginBottom="16dp"
+            android:layout_marginBottom="24dp"
+            app:boxBackgroundColor="@color/white"
+            app:boxCornerRadiusTopStart="16dp"
+            app:boxCornerRadiusTopEnd="16dp"
+            app:boxCornerRadiusBottomStart="16dp"
+            app:boxCornerRadiusBottomEnd="16dp"
             app:startIconDrawable="@android:drawable/ic_menu_search"
+            app:startIconTint="@color/text_medium"
             style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -39,6 +53,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:inputType="text"
+                android:textColor="@color/text_dark"
                 android:imeOptions="actionSearch" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -46,20 +61,23 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/rumah_tinggal"
+            android:text="🏠 @string/rumah_tinggal"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_primary"
+            android:textColor="@color/text_dark"
             android:layout_marginBottom="12dp"
             android:layout_marginTop="8dp" />
 
+        <!-- Tipe 21 -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardTipe21"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFE5B4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -67,28 +85,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/tipe_21"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Tipe 36 -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardTipe36"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFE5B4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -96,28 +126,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/tipe_36"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Tipe 45 -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardTipe45"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFE5B4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -125,28 +167,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/tipe_45"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Tipe 54 -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardTipe54"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFE5B4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -154,28 +208,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/tipe_54"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Tipe 60 -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardTipe60"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFE5B4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -183,28 +249,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/tipe_60"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Rumah 2 Lantai -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardRumah2Lantai"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFE5B4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -212,18 +290,27 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/rumah_2_lantai"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -231,20 +318,23 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/bangunan_komersial"
+            android:text="🏢 @string/bangunan_komersial"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_primary"
+            android:textColor="@color/text_dark"
             android:layout_marginBottom="12dp"
             android:layout_marginTop="16dp" />
 
+        <!-- Ruko 1 Lantai -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardRuko1Lantai"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#B4EEB4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -252,28 +342,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/ruko_1_lantai"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Ruko 2 Lantai -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardRuko2Lantai"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#B4EEB4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -281,28 +383,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/ruko_2_lantai"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Gedung Kantor 2 Lantai -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardGedungKantor2Lantai"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#B4EEB4"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -310,18 +424,27 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/gedung_kantor_2_lantai"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -329,20 +452,23 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/hunian_vertikal"
+            android:text="🏙️ @string/hunian_vertikal"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_primary"
+            android:textColor="@color/text_dark"
             android:layout_marginBottom="12dp"
             android:layout_marginTop="16dp" />
 
+        <!-- Apartemen 1 BR -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardApartemen1BR"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#E6E6FA"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -350,28 +476,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/apartemen_1_br"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Apartemen 2 BR -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardApartemen2BR"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#E6E6FA"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -379,28 +517,40 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/apartemen_2_br"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Kost-kostan -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardKostKostan"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#E6E6FA"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -408,18 +558,27 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/kost_kostan"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -427,20 +586,23 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/custom"
+            android:text="✨ @string/custom"
             android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="@color/gray_primary"
+            android:textColor="@color/text_dark"
             android:layout_marginBottom="12dp"
             android:layout_marginTop="16dp" />
 
+        <!-- Custom Input -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardCustom"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="32dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFB6C1"
+            app:strokeWidth="0dp"
             android:clickable="true"
             android:focusable="true"
             android:foreground="?attr/selectableItemBackground">
@@ -448,18 +610,27 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical"
                 android:clickable="false"
                 android:focusable="false">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:text="@string/input_luas_bangunan"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/gray_primary" />
+                    android:textColor="@color/text_dark" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="28sp"
+                    android:textColor="@color/text_dark" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 

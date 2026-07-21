@@ -12,6 +12,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.core.content.FileProvider;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -29,6 +30,7 @@ import com.rabin.rabinapp.viewmodel.SummaryViewModel;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
+import android.content.pm.ResolveInfo;
 
 public class SummaryFragment extends Fragment {
     private RecyclerView rvSummary;
@@ -171,15 +173,42 @@ public class SummaryFragment extends Fragment {
         });
 
         summaryViewModel.excelPath.observe(getViewLifecycleOwner(), path -> {
-            if (path != null) {
+            android.util.Log.d("SummaryFragment", "excelPath observer triggered: " + (path != null ? path : "null"));
+            if (path != null && !path.isEmpty()) {
                 excelPath = path;
+                android.util.Log.d("SummaryFragment", "Excel path received: " + path);
+                // Re-enable button
+                btnGenerateExcel.setEnabled(true);
+                btnGenerateExcel.setText(getString(R.string.generate_excel));
                 viewExcel(path);
             }
         });
 
+        summaryViewModel.excelGenerated.observe(getViewLifecycleOwner(), generated -> {
+            android.util.Log.d("SummaryFragment", "excelGenerated observer triggered: " + generated);
+            if (generated != null) {
+                if (!generated) {
+                    android.util.Log.e("SummaryFragment", "Excel generation FAILED");
+                    // Excel generation failed - re-enable button
+                    btnGenerateExcel.setEnabled(true);
+                    btnGenerateExcel.setText(getString(R.string.generate_excel));
+                    Toast.makeText(requireContext(), 
+                        getString(R.string.failed_generate_excel), 
+                        Toast.LENGTH_LONG).show();
+                } else {
+                    android.util.Log.d("SummaryFragment", "Excel generation SUCCESS");
+                }
+            }
+        });
+
         summaryViewModel.errorMessage.observe(getViewLifecycleOwner(), error -> {
+            android.util.Log.e("SummaryFragment", "errorMessage observer triggered: " + (error != null ? error : "null"));
             if (error != null && !error.isEmpty()) {
-                Toast.makeText(requireContext(), error, Toast.LENGTH_SHORT).show();
+                android.util.Log.e("SummaryFragment", "ERROR: " + error);
+                // Re-enable button on error
+                btnGenerateExcel.setEnabled(true);
+                btnGenerateExcel.setText(getString(R.string.generate_excel));
+                Toast.makeText(requireContext(), error, Toast.LENGTH_LONG).show();
             }
         });
     }
@@ -198,15 +227,42 @@ public class SummaryFragment extends Fragment {
         });
 
         btnGenerateExcel.setOnClickListener(v -> {
+            android.util.Log.d("SummaryFragment", "=== GENERATE EXCEL BUTTON CLICKED ===");
+            
+            if (selectedItems == null || selectedItems.isEmpty()) {
+                android.util.Log.e("SummaryFragment", "ERROR: No items selected");
+                Toast.makeText(requireContext(), getString(R.string.no_data_to_export), Toast.LENGTH_SHORT).show();
+                return;
+            }
+            
+            android.util.Log.d("SummaryFragment", "Selected items count: " + selectedItems.size());
+            
             String projectName = etProjectName.getText().toString().trim();
             if (projectName.isEmpty()) {
                 projectName = "Project " + System.currentTimeMillis();
             }
+            android.util.Log.d("SummaryFragment", "Project name: " + projectName);
+            
             double total = 0;
             for (SummaryItem item : selectedItems) {
                 total += item.getSubtotal();
             }
+            android.util.Log.d("SummaryFragment", "Total: " + total);
+            
+            // Disable button while generating
+            btnGenerateExcel.setEnabled(false);
+            btnGenerateExcel.setText(getString(R.string.generating_excel));
+            android.util.Log.d("SummaryFragment", "Button disabled, calling generateExcel...");
+            
             summaryViewModel.generateExcel(projectName, selectedItems, total);
+            android.util.Log.d("SummaryFragment", "generateExcel() called");
+            
+            // Re-enable button after a delay (will be re-enabled when excel is generated)
+            new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(() -> {
+                android.util.Log.d("SummaryFragment", "Re-enabling button after delay");
+                btnGenerateExcel.setEnabled(true);
+                btnGenerateExcel.setText(getString(R.string.generate_excel));
+            }, 3000);
         });
 
         if (btnSaveHistory != null) {
@@ -218,27 +274,85 @@ public class SummaryFragment extends Fragment {
 
     private void viewPdf(String path) {
         File file = new File(path);
+        if (!file.exists()) {
+            Toast.makeText(requireContext(), getString(R.string.pdf_not_found), Toast.LENGTH_SHORT).show();
+            return;
+        }
+        
         Intent intent = new Intent(Intent.ACTION_VIEW);
-        intent.setDataAndType(Uri.fromFile(file), "application/pdf");
-        intent.setFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
+        Uri uri;
         try {
+            uri = FileProvider.getUriForFile(requireContext(), 
+                    requireContext().getPackageName() + ".fileprovider", file);
+            intent.setDataAndType(uri, "application/pdf");
+            intent.setFlags(Intent.FLAG_ACTIVITY_NO_HISTORY | Intent.FLAG_GRANT_READ_URI_PERMISSION);
             startActivity(intent);
             Toast.makeText(requireContext(), "PDF generated successfully", Toast.LENGTH_SHORT).show();
         } catch (Exception e) {
-            Toast.makeText(requireContext(), "No PDF viewer found", Toast.LENGTH_SHORT).show();
+            // Fallback untuk Android versi lama
+            try {
+                uri = Uri.fromFile(file);
+                intent.setDataAndType(uri, "application/pdf");
+                intent.setFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
+                startActivity(intent);
+                Toast.makeText(requireContext(), getString(R.string.pdf_generated), Toast.LENGTH_SHORT).show();
+            } catch (Exception ex) {
+                Toast.makeText(requireContext(), getString(R.string.no_pdf_viewer), Toast.LENGTH_SHORT).show();
+            }
         }
     }
 
     private void viewExcel(String path) {
+        android.util.Log.d("SummaryFragment", "viewExcel called with path: " + path);
+        
         File file = new File(path);
+        if (!file.exists()) {
+            android.util.Log.e("SummaryFragment", "File does not exist: " + path);
+            Toast.makeText(requireContext(), getString(R.string.excel_not_found), Toast.LENGTH_SHORT).show();
+            return;
+        }
+        
+        android.util.Log.d("SummaryFragment", "File exists, size: " + file.length() + " bytes");
+        
         Intent intent = new Intent(Intent.ACTION_VIEW);
-        intent.setDataAndType(Uri.fromFile(file), "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
-        intent.setFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
+        Uri uri;
         try {
+            // Use FileProvider for Android 7.0+
+            uri = FileProvider.getUriForFile(requireContext(), 
+                    requireContext().getPackageName() + ".fileprovider", file);
+            android.util.Log.d("SummaryFragment", "FileProvider URI: " + uri.toString());
+            
+            intent.setDataAndType(uri, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+            intent.addFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
+            intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            
+            // Grant permission to all apps that can handle this intent
+            List<ResolveInfo> resolveInfoList = requireContext().getPackageManager()
+                    .queryIntentActivities(intent, android.content.pm.PackageManager.MATCH_DEFAULT_ONLY);
+            for (ResolveInfo resolveInfo : resolveInfoList) {
+                requireContext().grantUriPermission(
+                        resolveInfo.activityInfo.packageName,
+                        uri,
+                        Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            }
+            
             startActivity(intent);
-            Toast.makeText(requireContext(), "Excel generated successfully", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), getString(R.string.excel_generated), Toast.LENGTH_SHORT).show();
+            android.util.Log.d("SummaryFragment", "Excel opened successfully");
         } catch (Exception e) {
-            Toast.makeText(requireContext(), "No Excel viewer found", Toast.LENGTH_SHORT).show();
+            android.util.Log.e("SummaryFragment", "Error opening Excel with FileProvider: " + e.getMessage());
+            // Fallback untuk Android versi lama
+            try {
+                uri = Uri.fromFile(file);
+                intent.setDataAndType(uri, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+                intent.addFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
+                startActivity(intent);
+                Toast.makeText(requireContext(), getString(R.string.excel_generated), Toast.LENGTH_SHORT).show();
+                android.util.Log.d("SummaryFragment", "Excel opened with fallback method");
+            } catch (Exception ex) {
+                android.util.Log.e("SummaryFragment", "Error opening Excel: " + ex.getMessage());
+                Toast.makeText(requireContext(), getString(R.string.no_excel_viewer), Toast.LENGTH_SHORT).show();
+            }
         }
     }
 
@@ -252,6 +366,6 @@ public class SummaryFragment extends Fragment {
             total += item.getSubtotal();
         }
         summaryViewModel.saveToHistory(projectName, selectedItems, total, pdfPath, excelPath);
-        Toast.makeText(requireContext(), "Saved to history", Toast.LENGTH_SHORT).show();
+        Toast.makeText(requireContext(), getString(R.string.saved_to_history), Toast.LENGTH_SHORT).show();
     }
 }

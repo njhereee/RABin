@@ -39,6 +39,16 @@ public class ReferenceFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
         
+        // Redirect to HouseTypeFragment to avoid duplication
+        // HouseTypeFragment now handles all building types from database
+        if (getActivity() instanceof MainActivity) {
+            android.util.Log.d("ReferenceFragment", "Redirecting to HouseTypeFragment...");
+            HouseTypeFragment houseTypeFragment = new HouseTypeFragment();
+            ((MainActivity) getActivity()).replaceFragment(houseTypeFragment, false);
+            return;
+        }
+        
+        // Fallback: Keep old implementation if MainActivity is not available
         progressBar = view.findViewById(R.id.progressBar);
         etSearchBuilding = view.findViewById(R.id.etSearchBuilding);
         viewModel = new ViewModelProvider(this).get(ReferenceViewModel.class);
