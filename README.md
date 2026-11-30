@@ -145,6 +145,8 @@ Explore the additional technical and project documentation files included in thi
 ### 👥 Developed by Group 6 (Meteor) ☄️
 **Faculty of Computing — President University**
 
+**Project Leader:** Wesnita Ruth Angie
+
 *Habib Al Azhar • Mahader • Tatia Rohmatul Alsyifa • Vellanie Lawrence • Wesnita Ruth Angie*
 
 </div>
